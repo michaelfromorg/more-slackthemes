@@ -9,82 +9,36 @@ import {
 import { Label } from "@/components/ui/label";
 import { Switch } from "@/components/ui/switch";
 import { useThemeAnalytics } from "@/hooks/useThemeAnalytics";
+import { colorsByFrequency, paletteFromColors } from "@/lib/palette";
 import { processTheme } from "@/lib/theme-utils";
 import useThemeStore from "@/store/theme-store";
 import { RawTheme } from "@/types/theme";
-import chroma from "chroma-js";
 import { AlertCircle, Upload } from "lucide-react";
 import { useState } from "react";
 
 const MAX_FILE_SIZE = 5 * 1024 * 1024; // 5MB limit
 
-function extractDominantColors(imageEl: HTMLImageElement): chroma.Color[] {
+/** Reads an image's pixels, scaled down so large logos stay quick. */
+function imagePixels(image: HTMLImageElement): Uint8ClampedArray {
+  const scale = Math.min(1, 256 / Math.max(image.width, image.height));
   const canvas = document.createElement("canvas");
+  canvas.width = Math.max(1, Math.round(image.width * scale));
+  canvas.height = Math.max(1, Math.round(image.height * scale));
   const ctx = canvas.getContext("2d");
-  if (!ctx) return [];
-
-  canvas.width = imageEl.width;
-  canvas.height = imageEl.height;
-  ctx.drawImage(imageEl, 0, 0);
-
-  const imageData = ctx.getImageData(0, 0, canvas.width, canvas.height).data;
-  // const colors: chroma.Color[] = [];
-  const colorMap = new Map<string, number>();
-
-  // Sample colors at regular intervals
-  for (let i = 0; i < imageData.length; i += 40) {
-    const r = imageData[i];
-    const g = imageData[i + 1];
-    const b = imageData[i + 2];
-    if (r !== undefined && g !== undefined && b !== undefined) {
-      const color = chroma(r, g, b);
-      const hex = color.hex();
-      colorMap.set(hex, (colorMap.get(hex) || 0) + 1);
-    }
-  }
-
-  // Sort colors by frequency and convert back to chroma colors
-  const sortedColors = Array.from(colorMap.entries())
-    .sort((a, b) => b[1] - a[1])
-    .map(([hex]) => chroma(hex));
-
-  return sortedColors;
+  if (!ctx) return new Uint8ClampedArray();
+  ctx.drawImage(image, 0, 0, canvas.width, canvas.height);
+  return ctx.getImageData(0, 0, canvas.width, canvas.height).data;
 }
 
 function generateSlackTheme(
-  colors: chroma.Color[],
-  useGradient: boolean
+  image: HTMLImageElement,
+  useGradient: boolean,
 ): RawTheme {
-  // Sort colors by luminance
-  const sortedByLuminance = [...colors].sort(
-    (a, b) => b.luminance() - a.luminance()
-  );
-
-  // Get dark colors for system navigation
-  const darkColors = sortedByLuminance.filter((c) => c.luminance() < 0.3);
-  // Get mid-range colors for selected items and presence
-  const midColors = sortedByLuminance.filter(
-    (c) => c.luminance() >= 0.3 && c.luminance() < 0.7
-  );
-  // Get bright colors for notifications
-  const brightColors = sortedByLuminance.filter((c) => c.luminance() >= 0.7);
-
-  // Select the most appropriate colors
-  const systemNavigation = darkColors[0]?.hex() || "#1a1d21";
-  const selectedItems = midColors[0]?.hex() || "#1164A3";
-  const presenceIndication = midColors[1]?.hex() || "#2BAC76";
-  const notifications = brightColors[0]?.hex() || "#CD2553";
-
   return {
     name: "Generated Theme",
-    systemNavigation,
-    selectedItems,
-    presenceIndication,
-    notifications,
+    ...paletteFromColors(colorsByFrequency(imagePixels(image))),
     windowGradient: useGradient,
     darkerSidebars: false,
-    submitterName: undefined,
-    submitterLink: undefined,
     tags: ["generated"],
   };
 }
@@ -122,8 +76,7 @@ export function ThemeGenerator({ open, onOpenChange }: ThemeGeneratorProps) {
     reader.onload = (e) => {
       img.onload = () => {
         try {
-          const colors = extractDominantColors(img);
-          const rawTheme = generateSlackTheme(colors, useGradient);
+          const rawTheme = generateSlackTheme(img, useGradient);
           const newTheme = processTheme(rawTheme);
 
           setCurrentTheme(newTheme);
@@ -190,16 +143,17 @@ export function ThemeGenerator({ open, onOpenChange }: ThemeGeneratorProps) {
             <Label htmlFor="gradient-mode">Use window gradient</Label>
           </div>
 
-          <p className="text-xs text-muted-foreground">
+          <div className="text-xs text-muted-foreground">
             Upload your workspace logo (max 5MB) to automatically generate a
             matching Slack theme. The generator will create a theme with:
             <ul className="mt-2 list-disc list-inside">
-              <li>System Navigation color (from darkest colors)</li>
-              <li>Selected Items color (from mid-range colors)</li>
-              <li>Presence Indication (from mid-range colors)</li>
-              <li>Notifications (from brightest colors)</li>
+              <li>Sidebar from the logo&apos;s main color</li>
+              <li>
+                Active channel, online dot and badges from its other colors
+              </li>
+              <li>Colors adjusted where needed so text stays readable</li>
             </ul>
-          </p>
+          </div>
         </div>
       </DialogContent>
     </Dialog>
