@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button";
 import { alphaColor } from "@/lib/theme-utils";
 import useThemeStore from "@/store/theme-store";
 import { Bot, Hash } from "lucide-react";
+import Link from "next/link";
 
 export default function NotFound() {
   const { currentTheme } = useThemeStore();
@@ -102,14 +103,14 @@ at Stack.Overflow (caffeine.js:24/7)
         {/* Action Buttons */}
         <div className="border-t p-4 flex flex-wrap justify-center gap-4">
           <Button
-            onClick={() => (window.location.href = "/")}
+            asChild
             className="hover:brightness-110"
             style={{
               backgroundColor: selectedItems,
               color: inferred.selectedItemsText,
             }}
           >
-            Go Home
+            <Link href="/">Go Home</Link>
           </Button>
           <Button
             variant="outline"
