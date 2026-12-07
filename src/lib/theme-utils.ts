@@ -80,28 +80,6 @@ export function processTheme(rawTheme: RawTheme): Theme {
   };
 }
 
-/**
- * Builds a plain-language, crawlable description of a theme's colors.
- * Used for SEO content and structured data so search engines can index
- * each theme by name and palette.
- */
-export function describeTheme(theme: Theme): string {
-  const { systemNavigation, selectedItems, presenceIndication, notifications } =
-    theme.colors;
-  let description =
-    `${theme.name} is a Slack theme with a ${systemNavigation} sidebar, ` +
-    `${selectedItems} active item highlight, ` +
-    `${presenceIndication} presence indicator, ` +
-    `and ${notifications} notification badge.`;
-  if (theme.windowGradient) {
-    description += " Features a window gradient.";
-  }
-  if (theme.submitter) {
-    description += ` Submitted by ${theme.submitter.name}.`;
-  }
-  return description;
-}
-
 const HUE_NAMES: [maxHue: number, name: string][] = [
   [15, "red"],
   [40, "orange"],
@@ -140,9 +118,32 @@ function withArticle(phrase: string): string {
 }
 
 /**
+ * A plain-language description of a theme's colors for the page body, the
+ * crawlable catalog and structured data. Uses color names rather than hex
+ * codes, which people don't search for; the theme page lists the exact
+ * values in its Colors section.
+ */
+export function describeTheme(theme: Theme): string {
+  const { systemNavigation, selectedItems, presenceIndication, notifications } =
+    theme.colors;
+  let description =
+    `${theme.name} is a Slack theme with ${withArticle(colorName(systemNavigation))} sidebar, ` +
+    `${colorName(selectedItems)} highlights, ` +
+    `${withArticle(colorName(presenceIndication))} presence dot ` +
+    `and ${colorName(notifications)} notification badges.`;
+  if (theme.windowGradient) {
+    description += " It uses a window gradient.";
+  }
+  if (theme.submitter) {
+    description += ` Submitted by ${theme.submitter.name}.`;
+  }
+  return description;
+}
+
+/**
  * A short, human pitch for a theme, sized for a search-result snippet
  * (~160 chars). Search Console showed hex-only descriptions getting low
- * click-through; describeTheme keeps the exact hex values for the page body.
+ * click-through.
  */
 export function themeMetaDescription(theme: Theme): string {
   const sidebar = colorName(theme.colors.systemNavigation);

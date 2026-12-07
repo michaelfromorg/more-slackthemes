@@ -4,6 +4,7 @@ import { previousSlugs } from "./slug.mjs";
 import { describe, expect, it } from "vitest";
 import {
   colorName,
+  describeTheme,
   processTheme,
   relatedThemes,
   themeMetaDescription,
@@ -147,5 +148,40 @@ describe("previousSlugs", () => {
 describe("colorName greens", () => {
   it("names the Christmas sidebar dark green, not dark teal", () => {
     expect(colorName("#1B5E48")).toBe("dark green");
+  });
+});
+
+describe("describeTheme", () => {
+  it("names the colors in words", () => {
+    const theme = buildTheme({
+      name: "Christmas",
+      systemNavigation: "#1B5E48",
+      selectedItems: "#DB2E3F",
+      presenceIndication: "#F2C14E",
+      notifications: "#DB2E3F",
+    });
+
+    expect(describeTheme(theme)).toBe(
+      "Christmas is a Slack theme with a dark green sidebar, red highlights, " +
+        "a yellow presence dot and red notification badges."
+    );
+  });
+
+  it("mentions the gradient and submitter", () => {
+    const theme = buildTheme({
+      name: "Aubergine",
+      systemNavigation: "#3F0E40",
+      selectedItems: "#1164A3",
+      presenceIndication: "#2BAC76",
+      notifications: "#E01E1E",
+      windowGradient: true,
+      submitterName: "paracycle",
+    });
+
+    expect(describeTheme(theme)).toBe(
+      "Aubergine is a Slack theme with a dark purple sidebar, blue highlights, " +
+        "a green presence dot and red notification badges. " +
+        "It uses a window gradient. Submitted by paracycle."
+    );
   });
 });
