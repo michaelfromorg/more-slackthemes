@@ -106,7 +106,7 @@ const HUE_NAMES: [maxHue: number, name: string][] = [
   [15, "red"],
   [40, "orange"],
   [65, "yellow"],
-  [150, "green"],
+  [165, "green"],
   [190, "teal"],
   [250, "blue"],
   [275, "indigo"],

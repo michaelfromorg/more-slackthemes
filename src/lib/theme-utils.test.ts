@@ -1,4 +1,5 @@
 import { RawTheme } from "@/types/theme";
+import { previousSlugs } from "./slug.mjs";
 import { describe, expect, it } from "vitest";
 import {
   colorName,
@@ -125,5 +126,35 @@ describe("slugs", () => {
 
   it("drops punctuation and trims edge dashes", () => {
     expect(buildTheme({ name: "-Tokyo Night!-" }).slug).toBe("tokyo-night");
+  });
+});
+
+describe("accented names", () => {
+  it("strips accents instead of dropping the letter", () => {
+    expect(buildTheme({ name: "Rosé Pine" }).slug).toBe("rose-pine");
+  });
+});
+
+describe("previousSlugs", () => {
+  it("lists the accent-dropping slug an accented theme used to have", () => {
+    expect(previousSlugs("FC Bayern München")).toEqual(["fc-bayern-mnchen"]);
+  });
+
+  it("lists the triple-dash slug of a spaced hyphen", () => {
+    expect(previousSlugs("WillowTree - Dark")).toEqual(["willowtree---dark"]);
+  });
+
+  it("lists the slug of a renamed theme's old name", () => {
+    expect(previousSlugs("Utah Mammoth")).toEqual(["utah-hockey-club"]);
+  });
+
+  it("is empty for a theme whose slug never changed", () => {
+    expect(previousSlugs("Dracula")).toEqual([]);
+  });
+});
+
+describe("colorName greens", () => {
+  it("names the Christmas sidebar dark green, not dark teal", () => {
+    expect(colorName("#1B5E48")).toBe("dark green");
   });
 });

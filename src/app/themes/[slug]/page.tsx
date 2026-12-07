@@ -2,7 +2,7 @@ import { CopyThemeButton } from "@/components/themes/CopyThemeButton";
 import { ThemeMockup } from "@/components/themes/ThemeMockup";
 import { themes } from "@/data/themes";
 import { SITE_URL } from "@/lib/constants";
-import { legacySlug } from "@/lib/slug.mjs";
+import { previousSlugs } from "@/lib/slug.mjs";
 import {
   describeTheme,
   generateThemeString,
@@ -14,12 +14,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
-// Old URLs from before slugs collapsed runs of dashes, mapped to their theme.
+// Old URLs (renamed themes, older slug formats), mapped to their theme.
 // GitHub Pages can't send real redirects, so each gets a static page that
 // meta-refreshes to the new URL (which Google treats as a redirect).
 const legacyRedirects = new Map(
   themes
-    .map((theme) => [legacySlug(theme.name), theme] as const)
+    .flatMap((theme) => previousSlugs(theme.name).map((old) => [old, theme] as const))
     .filter(([old]) => !themes.some((t) => t.slug === old))
 );
 

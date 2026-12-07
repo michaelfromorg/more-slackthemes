@@ -88,7 +88,7 @@ def convert_theme(theme: SlackTheme) -> ModernSlackTheme:
 
     return {
         "name": theme["name"],
-        "system_navigation": colors[1].strip(),  # Use Menu BG as system nav
+        "system_navigation": colors[0].strip(),  # Use Column BG (the sidebar) as system nav
         "selected_items": colors[2].strip(),  # Use Active Item
         "presence_indication": colors[6].strip(),  # Use Active Presence
         "notifications": colors[7].strip(),  # Use Mention Badge

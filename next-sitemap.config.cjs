@@ -1,3 +1,6 @@
+const { readFileSync } = require("node:fs");
+const { join } = require("node:path");
+
 /** @type {import('next-sitemap').IConfig} */
 module.exports = {
   siteUrl: "https://slack.michaeldemar.co",
@@ -9,7 +12,20 @@ module.exports = {
   changefreq: "weekly",
   priority: 0.7,
   sitemapSize: 7000,
-  // Current slugs never contain "--"; those are legacy redirect pages.
-  exclude: ["/api/*", "/_next/*", "/static/*", "/404", "/500", "/themes/*--*"],
+  exclude: ["/api/*", "/_next/*", "/static/*", "/404", "/500"],
+  // Leave out the meta-refresh pages for old theme URLs (see
+  // src/app/themes/[slug]/page.tsx); only their targets belong in the sitemap.
+  transform: async (config, path) => {
+    const html = path.startsWith("/themes/")
+      ? readFileSync(join(__dirname, "out", `${path}.html`), "utf8")
+      : "";
+    if (html.includes('http-equiv="refresh"')) return null;
+    return {
+      loc: path,
+      changefreq: config.changefreq,
+      priority: config.priority,
+      lastmod: config.autoLastmod ? new Date().toISOString() : undefined,
+    };
+  },
   generateIndexSitemap: false,
 };
