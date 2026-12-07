@@ -4,12 +4,12 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-A statically-exported Next.js 15 (App Router) site for browsing, sharing, and generating Slack themes. It renders a Slack-clone UI as a live preview. Deployed to GitHub Pages at https://slack.michaeldemar.co. There is no server runtime — no API routes, no SSR at request time, no dynamic functions. Everything is prerendered to `out/`.
+A statically-exported Next.js 16 (App Router) site for browsing, sharing, and generating Slack themes. It renders a Slack-clone UI as a live preview. Deployed to GitHub Pages at https://slack.michaeldemar.co. There is no server runtime — no API routes, no SSR at request time, no dynamic functions. Everything is prerendered to `out/`.
 
 ## Commands
 
 - `npm run dev` — dev server (Turbopack) at http://localhost:3000
-- `npm run lint` — ESLint (`next lint`)
+- `npm run lint` — ESLint CLI (flat config in `eslint.config.mjs`; `next lint` no longer exists in Next 16)
 - `npm test` — Vitest unit tests
 - `npm run build` — full production pipeline (see below)
 - `npm run generate:og` — regenerate per-theme OG images only
