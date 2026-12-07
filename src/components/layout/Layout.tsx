@@ -2,6 +2,7 @@
 
 import { alphaColor } from "@/lib/theme-utils";
 import useThemeStore from "@/store/theme-store";
+import { usePathname } from "next/navigation";
 import { useEffect } from "react";
 import { ChannelSidebar } from "./ChannelSidebar";
 import { TeamSidebar } from "./TeamSidebar";
@@ -16,9 +17,12 @@ export function Layout({ children }: LayoutProps) {
   const { colors, windowGradient } = currentTheme;
   const { inferred } = colors;
 
+  // Layout persists across client-side navigation (e.g. related-theme links),
+  // so re-read the URL on every route change, not just the first load.
+  const pathname = usePathname();
   useEffect(() => {
     initializeFromUrl();
-  }, [initializeFromUrl]);
+  }, [initializeFromUrl, pathname]);
 
   return (
     <div className="h-screen flex flex-col">
