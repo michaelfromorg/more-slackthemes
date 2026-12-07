@@ -8,9 +8,6 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  alternates: {
-    canonical: "/",
-  },
   title: "Slack Themes - Browse, Share & Generate Custom Workspace Themes",
   description:
     "Create, customize, and share beautiful Slack themes. Preview themes live, generate colors from workspace logos, and apply them instantly to your Slack workspace.",
@@ -49,10 +46,6 @@ export const metadata: Metadata = {
     ],
   },
   manifest: "/site.webmanifest",
-  robots: {
-    index: true,
-    follow: true,
-  },
   // TODO(michaelfromyeg): validate this!/
   // https://search.google.com/search-console?resource_id=sc-domain%3Aslack.michaeldemar.co
   // verification: {

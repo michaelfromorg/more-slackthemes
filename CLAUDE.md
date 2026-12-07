@@ -10,13 +10,14 @@ A statically-exported Next.js 15 (App Router) site for browsing, sharing, and ge
 
 - `npm run dev` — dev server (Turbopack) at http://localhost:3000
 - `npm run lint` — ESLint (`next lint`)
+- `npm test` — Vitest unit tests
 - `npm run build` — full production pipeline (see below)
 - `npm run generate:og` — regenerate per-theme OG images only
 - `npm run serve` — serve the built `out/` dir locally
 
-There is **no test suite** (no test runner is configured). Verify changes by building and inspecting the exported HTML in `out/`, or by running `npm run dev`. There is no typecheck script; run `npx tsc --noEmit` directly.
+`npm test` runs the Vitest unit tests (`src/**/*.test.ts`), currently covering `theme-utils.ts`. For page-level changes, also build and inspect the exported HTML in `out/`, or run `npm run dev`. There is no typecheck script; run `npx tsc --noEmit` directly.
 
-Node version is pinned via `.nvmrc` (`lts/jod`, i.e. Node 22); CI runs Node 20.
+Node version is pinned via `.nvmrc` (`lts/jod`, i.e. Node 22); CI also runs Node 22.
 
 ### The build pipeline and its env requirement
 
@@ -38,7 +39,7 @@ npm run generate:og && npx next build && npx next-sitemap --config next-sitemap.
 
 ### Data flow: Notion → JSON → processed themes
 
-The source of truth is a Notion database. `scripts/notion.js` pulls it into `src/data/themes.json` as `RawTheme[]` (name + four hex colors + flags + submitter + tags). At import time, `src/data/themes.ts` maps each raw theme through `processTheme` (`src/lib/theme-utils.ts`) into the richer `Theme` type used everywhere. `processTheme` uses **chroma-js** to infer colors that aren't stored: readable text colors (contrast-based), sidebar hover/active states, and gradient endpoints. Slugs are derived from the name via `createSlug`. Types live in `src/types/theme.ts` (`RawTheme` → `Theme` → `ProcessedTheme`).
+The source of truth is a Notion database. `scripts/notion.js` pulls it into `src/data/themes.json` as `RawTheme[]` (name + four hex colors + flags + submitter + tags). At import time, `src/data/themes.ts` maps each raw theme through `processTheme` (`src/lib/theme-utils.ts`) into the richer `Theme` type used everywhere. `processTheme` uses **chroma-js** to infer colors that aren't stored: readable text colors (contrast-based), sidebar hover/active states, and gradient endpoints. Slugs are derived from the name via `createSlug` in `src/lib/slug.mjs` (plain JS so `scripts/generate-og.mjs` shares it). Changing slugs changes indexed URLs: old slugs from `legacySlug` get static meta-refresh redirect pages in `themes/[slug]/page.tsx`. Types live in `src/types/theme.ts` (`RawTheme` → `Theme` → `ProcessedTheme`).
 
 When changing theme color logic, edit `theme-utils.ts` — both the grid preview and the per-theme pages depend on its inferred colors and on `generateThemeString`/`describeTheme`.
 

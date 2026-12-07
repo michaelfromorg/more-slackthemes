@@ -9,6 +9,7 @@ module.exports = {
   changefreq: "weekly",
   priority: 0.7,
   sitemapSize: 7000,
-  exclude: ["/api/*", "/_next/*", "/static/*", "/404", "/500"],
+  // Current slugs never contain "--"; those are legacy redirect pages.
+  exclude: ["/api/*", "/_next/*", "/static/*", "/404", "/500", "/themes/*--*"],
   generateIndexSitemap: false,
 };

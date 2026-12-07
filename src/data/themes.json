@@ -483,7 +483,7 @@
     "name": "Christmas",
     "systemNavigation": "#1B5E48",
     "selectedItems": "#db2e3f",
-    "presenceIndication": "#1B5E48",
+    "presenceIndication": "#F2C14E",
     "notifications": "#DB2E3F",
     "windowGradient": false,
     "darkerSidebars": false,
@@ -2375,6 +2375,18 @@
     "tags": [
       "paracycle"
     ]
+  },
+  {
+    "name": "Notion",
+    "systemNavigation": "#2B2B2B",
+    "selectedItems": "#D1D1CF",
+    "presenceIndication": "#2ECC71",
+    "notifications": "#EB5757",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "",
+    "submitterLink": "",
+    "tags": []
   },
   {
     "name": "Numix",
