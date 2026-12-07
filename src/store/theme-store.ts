@@ -20,17 +20,43 @@ interface ThemeStore {
   getTagCount: (tag: string) => number;
 }
 
+/**
+ * The themes shown in the grid: those whose name contains the query (any
+ * case) and that carry the tag ("general" means every theme), sorted by
+ * name. Returns a new array; the catalog itself is never reordered.
+ */
+export function filterThemes(
+  themes: Theme[],
+  query: string,
+  tag: string
+): Theme[] {
+  const needle = query.trim().toLowerCase();
+  return themes
+    .filter(
+      (theme) =>
+        theme.name.toLowerCase().includes(needle) &&
+        (tag === "general" || theme.tags?.includes(tag))
+    )
+    .sort((a, b) => a.name.localeCompare(b.name, undefined, { numeric: true }));
+}
+
 const useThemeStore = create<ThemeStore>((set, get) => ({
   themes: defaultThemes,
   currentTheme: defaultTheme,
   searchQuery: "",
   activeTag: "general",
-  filteredThemes: defaultThemes,
+  filteredThemes: filterThemes(defaultThemes, "", "general"),
 
   setCurrentTheme: (theme: Theme) => {
     if (typeof window !== "undefined") {
       const url = new URL(window.location.href);
-      url.searchParams.set("theme", theme.slug);
+      // A theme made by the generator isn't in the catalog, so a ?theme=
+      // link to it would load the default theme instead.
+      if (get().themes.some((t) => t.slug === theme.slug)) {
+        url.searchParams.set("theme", theme.slug);
+      } else {
+        url.searchParams.delete("theme");
+      }
       window.history.replaceState({}, "", url.toString());
     }
     set({ currentTheme: theme });
@@ -49,27 +75,16 @@ const useThemeStore = create<ThemeStore>((set, get) => ({
 
     set((state) => ({
       activeTag: tag,
-      filteredThemes: state.themes.filter((theme) => {
-        const matchesSearch = theme.name
-          .toLowerCase()
-          .includes(state.searchQuery.toLowerCase());
-        const matchesTag = tag === "general" || theme.tags?.includes(tag);
-        return matchesSearch && matchesTag;
-      }),
+      filteredThemes: filterThemes(state.themes, state.searchQuery, tag),
     }));
   },
 
-  setSearchQuery: (query: string) => {
-    const searchQuery = query.toLowerCase();
+  // Stores the query exactly as typed, since it is also the search box's
+  // value; filterThemes does the case-insensitive matching.
+  setSearchQuery: (searchQuery: string) => {
     set((state) => ({
       searchQuery,
-      filteredThemes: state.themes.filter((theme) => {
-        const matchesSearch = theme.name.toLowerCase().includes(searchQuery);
-        const matchesTag =
-          state.activeTag === "general" ||
-          theme.tags?.includes(state.activeTag);
-        return matchesSearch && matchesTag;
-      }),
+      filteredThemes: filterThemes(state.themes, searchQuery, state.activeTag),
     }));
   },
 

@@ -8,7 +8,8 @@ import {
   TooltipTrigger,
 } from "@/components/ui/tooltip";
 import { Theme } from "@/types/theme";
-import { ExternalLink } from "lucide-react";
+import { ArrowRight, ExternalLink } from "lucide-react";
+import Link from "next/link";
 import { ThemeMockup } from "./ThemeMockup";
 
 interface ThemePreviewProps {
@@ -59,29 +60,39 @@ export function ThemePreview({ theme, setActiveTag }: ThemePreviewProps) {
             )}
           </div>
 
-          {/* Tags */}
-          {theme.tags && theme.tags.length > 0 && (
-            <div className="flex flex-wrap gap-1">
-              <TooltipProvider>
-                {theme.tags.map((tag) => (
-                  <Tooltip key={tag}>
-                    <TooltipTrigger>
-                      <Badge
-                        variant="secondary"
-                        className="text-xs px-2 py-0"
-                        onClick={() => setActiveTag(tag)}
-                      >
-                        {tag}
-                      </Badge>
-                    </TooltipTrigger>
-                    <TooltipContent>
-                      <p>Filter by {tag}</p>
-                    </TooltipContent>
-                  </Tooltip>
-                ))}
-              </TooltipProvider>
-            </div>
-          )}
+          <div className="flex items-start justify-between gap-2">
+            {/* Tags */}
+            {theme.tags && theme.tags.length > 0 && (
+              <div className="flex flex-wrap gap-1">
+                <TooltipProvider>
+                  {theme.tags.map((tag) => (
+                    <Tooltip key={tag}>
+                      <TooltipTrigger>
+                        <Badge
+                          variant="secondary"
+                          className="text-xs px-2 py-0"
+                          onClick={() => setActiveTag(tag)}
+                        >
+                          {tag}
+                        </Badge>
+                      </TooltipTrigger>
+                      <TooltipContent>
+                        <p>Filter by {tag}</p>
+                      </TooltipContent>
+                    </Tooltip>
+                  ))}
+                </TooltipProvider>
+              </div>
+            )}
+            <Link
+              href={`/themes/${theme.slug}`}
+              className="ml-auto flex shrink-0 items-center gap-1 text-xs text-gray-500 hover:text-gray-700"
+            >
+              Details
+              <ArrowRight className="w-3 h-3" />
+              <span className="sr-only"> about {theme.name}</span>
+            </Link>
+          </div>
         </div>
       </div>
     </div>

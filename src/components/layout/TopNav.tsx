@@ -1,6 +1,7 @@
 import { NOTION_FORM_URL } from "@/lib/constants";
 import { alphaColor } from "@/lib/theme-utils";
 import { getShortcutText } from "@/lib/utils";
+import { useHomeGrid } from "@/hooks/useHomeGrid";
 import useThemeStore from "@/store/theme-store";
 import { Search, User, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
@@ -9,6 +10,7 @@ import { ThemeModeSwitch } from "./ThemeModeSwitch";
 
 export function TopNav() {
   const { currentTheme, searchQuery, setSearchQuery } = useThemeStore();
+  const { search } = useHomeGrid();
   const { colors } = currentTheme;
   const { systemNavigation, inferred } = colors;
 
@@ -70,7 +72,7 @@ export function TopNav() {
             className="flex-1 bg-transparent outline-none placeholder:text-inherit placeholder:opacity-50"
             placeholder={placeholderText}
             value={searchQuery}
-            onChange={(e) => setSearchQuery(e.target.value)}
+            onChange={(e) => search(e.target.value)}
             onFocus={() => setIsFocused(true)}
             onBlur={() => setIsFocused(false)}
             style={{ color: inferred.systemNavigationText }}

@@ -1,7 +1,10 @@
 import { Button } from "@/components/ui/button";
+import useThemeStore from "@/store/theme-store";
 import { Hash, Info, Star, UserPlus } from "lucide-react";
 
 export function ChannelHeader() {
+  const activeTag = useThemeStore((state) => state.activeTag);
+
   return (
     <div className="border-b px-4 py-2">
       {/* Channel title row */}
@@ -10,7 +13,7 @@ export function ChannelHeader() {
           <div className="flex items-center">
             <button className="flex items-center hover:text-gray-600 font-bold">
               <Hash className="w-4 h-4 mr-1" />
-              <span>general</span>
+              <span>{activeTag}</span>
             </button>
             <button className="ml-2 text-gray-500 hover:text-gray-600">
               <Star className="w-4 h-4" />

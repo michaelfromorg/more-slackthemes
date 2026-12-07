@@ -2,7 +2,7 @@
 
 import { Button } from "@/components/ui/button";
 import { ExternalLink } from "lucide-react";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 interface CopyThemeButtonProps {
   themeString: string;
@@ -15,6 +15,12 @@ interface CopyThemeButtonProps {
  */
 export function CopyThemeButton({ themeString }: CopyThemeButtonProps) {
   const [copied, setCopied] = useState(false);
+
+  useEffect(() => {
+    if (!copied) return;
+    const timeout = setTimeout(() => setCopied(false), 2000);
+    return () => clearTimeout(timeout);
+  }, [copied]);
 
   const handleClick = async () => {
     try {
