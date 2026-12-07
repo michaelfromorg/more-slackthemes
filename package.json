@@ -9,10 +9,12 @@
     "generate:og": "node scripts/generate-og.mjs",
     "build": "npm run generate:og && next build",
     "postbuild": "next-sitemap --config next-sitemap.config.cjs",
+    "build:snapshot": "npm run generate:og && next build && next-sitemap --config next-sitemap.config.cjs",
     "start": "next start",
     "serve": "npx serve@latest out",
     "lint": "eslint .",
     "test": "vitest run",
+    "typecheck": "tsc --noEmit",
     "help": "next --help"
   },
   "dependencies": {
