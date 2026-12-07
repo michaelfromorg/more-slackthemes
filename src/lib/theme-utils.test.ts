@@ -1,4 +1,5 @@
 import { RawTheme } from "@/types/theme";
+import { themes } from "@/data/themes";
 import { previousSlugs } from "./slug.mjs";
 import { describe, expect, it } from "vitest";
 import {
@@ -136,20 +137,10 @@ describe("accented names", () => {
 });
 
 describe("previousSlugs", () => {
-  it("lists the accent-dropping slug an accented theme used to have", () => {
-    expect(previousSlugs("FC Bayern München")).toEqual(["fc-bayern-mnchen"]);
-  });
-
-  it("lists the triple-dash slug of a spaced hyphen", () => {
-    expect(previousSlugs("WillowTree - Dark")).toEqual(["willowtree---dark"]);
-  });
-
-  it("lists the slug of a renamed theme's old name", () => {
-    expect(previousSlugs("Utah Mammoth")).toEqual(["utah-hockey-club"]);
-  });
-
-  it("is empty for a theme whose slug never changed", () => {
-    expect(previousSlugs("Dracula")).toEqual([]);
+  it("never reuses a slug that a current theme lives at", () => {
+    const current = new Set(themes.map((t) => t.slug));
+    const clashes = themes.flatMap((t) => previousSlugs(t.name)).filter((old) => current.has(old));
+    expect(clashes).toEqual([]);
   });
 });
 

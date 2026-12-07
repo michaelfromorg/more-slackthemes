@@ -8,40 +8,34 @@
  * @returns {string}
  */
 export function createSlug(name) {
-  return legacySlug(name.normalize("NFD").replace(/[̀-ͯ]/g, ""))
+  return name
+    .normalize("NFD")
+    .replace(/[̀-ͯ]/g, "")
+    .toLowerCase()
+    .replace(/[^\w\s-]/g, "")
+    .replace(/\s+/g, "-")
     .replace(/-+/g, "-")
     .replace(/^-|-$/g, "");
 }
 
-// Themes renamed in Notion, keyed by current name. Their old URLs were
-// indexed, so they keep redirect pages.
-const RENAMED_FROM = {
-  "Utah Mammoth": ["Utah Hockey Club"],
+// Slugs that were published (and indexed) before a theme's current one,
+// keyed by current name. Each gets a redirect page, so add an entry whenever
+// a theme is renamed in Notion or the slug format changes.
+const PREVIOUS_SLUGS = {
+  // Before runs of dashes were collapsed.
+  "WillowTree - Dark": ["willowtree---dark"],
+  "WillowTree - Light": ["willowtree---light"],
+  // Before accents were stripped (the letter was dropped).
+  "FC Bayern München": ["fc-bayern-mnchen"],
+  // Renamed in 2025.
+  "Utah Mammoth": ["utah-hockey-club"],
 };
 
 /**
- * Every slug this theme was published under before its current one, so each
- * can get a redirect page. Covers renames and older slug formats.
+ * Slugs this theme was published under before its current one.
  * @param {string} name
  * @returns {string[]}
  */
 export function previousSlugs(name) {
-  const current = createSlug(name);
-  const names = [name, ...(RENAMED_FROM[name] ?? [])];
-  const slugs = names.flatMap((n) => [legacySlug(n), createSlug(n)]);
-  return [...new Set(slugs)].filter((slug) => slug !== current);
-}
-
-/**
- * The slug format used before runs of dashes were collapsed and accents were
- * stripped ("WillowTree - Dark" -> "willowtree---dark", "München" ->
- * "mnchen").
- * @param {string} name
- * @returns {string}
- */
-function legacySlug(name) {
-  return name
-    .toLowerCase()
-    .replace(/[^\w\s-]/g, "")
-    .replace(/\s+/g, "-");
+  return PREVIOUS_SLUGS[name] ?? [];
 }
