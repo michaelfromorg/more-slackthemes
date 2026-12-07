@@ -1,80 +1,74 @@
-// components/theme-provider.tsx
 "use client";
 
-import { createContext, useContext, useEffect, useState } from "react";
+import { createContext, useContext, useEffect, useSyncExternalStore } from "react";
 
-type Theme = "light" | "dark" | undefined;
+type Theme = "light" | "dark";
 
-type ThemeProviderProps = {
-  children: React.ReactNode;
-  defaultTheme?: Theme;
-  storageKey?: string;
-};
+const STORAGE_KEY = "theme-mode";
+
+/**
+ * Runs inline in <head>, before first paint, so the saved (or system) mode is
+ * applied without a flash and survives reloads. The <html> class it sets is
+ * the single source of truth; the provider only reads and updates it.
+ */
+export const themeInitScript = `try{var t=localStorage.getItem(${JSON.stringify(
+  STORAGE_KEY
+)});if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.classList.add(t)}catch(e){}`;
+
+const listeners = new Set<() => void>();
+
+function subscribe(listener: () => void) {
+  listeners.add(listener);
+  return () => listeners.delete(listener);
+}
+
+function readTheme(): Theme {
+  return document.documentElement.classList.contains("dark") ? "dark" : "light";
+}
+
+function applyTheme(theme: Theme) {
+  const root = document.documentElement;
+  root.classList.remove("light", "dark");
+  root.classList.add(theme);
+  listeners.forEach((listener) => listener());
+}
 
 type ThemeProviderState = {
-  theme: Theme;
+  // undefined during prerender, before the client knows the mode.
+  theme: Theme | undefined;
   setTheme: (theme: Theme) => void;
 };
 
-const initialState: ThemeProviderState = {
-  theme: undefined,
-  setTheme: () => null,
-};
+const ThemeProviderContext = createContext<ThemeProviderState | undefined>(
+  undefined
+);
 
-const ThemeProviderContext = createContext<ThemeProviderState>(initialState);
-
-export function ThemeProvider({
-  children,
-  defaultTheme = "light",
-  storageKey = "ui-theme",
-  ...props
-}: ThemeProviderProps) {
-  const [theme, setTheme] = useState<Theme>(defaultTheme);
+export function ThemeProvider({ children }: { children: React.ReactNode }) {
+  const theme = useSyncExternalStore(subscribe, readTheme, () => undefined);
 
   useEffect(() => {
-    const root = window.document.documentElement;
-    const initialColorValue = root.classList.contains("dark")
-      ? "dark"
-      : "light";
-
-    // Set initial theme from localStorage or system preference
-    setTheme(initialColorValue);
-
-    // Watch for system theme changes
+    // Follow the OS setting until the user picks a mode explicitly.
     const mediaQuery = window.matchMedia("(prefers-color-scheme: dark)");
-    const handleChange = () => {
-      if (!localStorage.getItem(storageKey)) {
-        setTheme(mediaQuery.matches ? "dark" : "light");
+    const followSystem = () => {
+      if (!localStorage.getItem(STORAGE_KEY)) {
+        applyTheme(mediaQuery.matches ? "dark" : "light");
       }
     };
+    mediaQuery.addEventListener("change", followSystem);
+    return () => mediaQuery.removeEventListener("change", followSystem);
+  }, []);
 
-    mediaQuery.addEventListener("change", handleChange);
-    return () => mediaQuery.removeEventListener("change", handleChange);
-  }, [storageKey]);
-
-  useEffect(() => {
-    if (theme) {
-      const root = window.document.documentElement;
-      root.classList.remove("light", "dark");
-      root.classList.add(theme);
-      try {
-        localStorage.setItem(storageKey, theme);
-      } catch (e) {
-        // Handle localStorage errors
-        console.error("Failed to save theme preference:", e);
-      }
+  const setTheme = (next: Theme) => {
+    applyTheme(next);
+    try {
+      localStorage.setItem(STORAGE_KEY, next);
+    } catch (e) {
+      console.error("Failed to save theme preference:", e);
     }
-  }, [theme, storageKey]);
-
-  const value = {
-    theme,
-    setTheme: (theme: Theme) => {
-      setTheme(theme);
-    },
   };
 
   return (
-    <ThemeProviderContext.Provider {...props} value={value}>
+    <ThemeProviderContext.Provider value={{ theme, setTheme }}>
       {children}
     </ThemeProviderContext.Provider>
   );
@@ -82,9 +76,7 @@ export function ThemeProvider({
 
 export const useTheme = () => {
   const context = useContext(ThemeProviderContext);
-
   if (context === undefined)
     throw new Error("useTheme must be used within a ThemeProvider");
-
   return context;
 };

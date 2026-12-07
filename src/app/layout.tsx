@@ -2,7 +2,7 @@ import { GoogleAnalytics } from "@/components/layout/GoogleAnalytics";
 import { Layout } from "@/components/layout/Layout";
 import { SITE_URL } from "@/lib/constants";
 import { lato } from "@/lib/fonts";
-import { ThemeProvider } from "@/providers/ThemeProvider";
+import { ThemeProvider, themeInitScript } from "@/providers/ThemeProvider";
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
@@ -66,8 +66,11 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
+      </head>
       <body className={`${lato.variable} font-sans`}>
-        <ThemeProvider defaultTheme="light" storageKey="theme-mode">
+        <ThemeProvider>
           <Layout>{children}</Layout>
           <GoogleAnalytics />
         </ThemeProvider>
