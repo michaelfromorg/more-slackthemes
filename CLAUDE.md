@@ -11,11 +11,13 @@ A statically-exported Next.js 16 (App Router) site for browsing, sharing, and ge
 - `npm run dev` — dev server (Turbopack) at http://localhost:3000
 - `npm run lint` — ESLint CLI (flat config in `eslint.config.mjs`; `next lint` no longer exists in Next 16)
 - `npm test` — Vitest unit tests
+- `npm run typecheck` — `tsc --noEmit`
+- `npm run build:snapshot` — build against the committed `themes.json`, no Notion credentials needed
 - `npm run build` — full production pipeline (see below)
 - `npm run generate:og` — regenerate per-theme OG images only
 - `npm run serve` — serve the built `out/` dir locally
 
-`npm test` runs the Vitest unit tests (`src/**/*.test.ts`), currently covering `theme-utils.ts`. For page-level changes, also build and inspect the exported HTML in `out/`, or run `npm run dev`. There is no typecheck script; run `npx tsc --noEmit` directly.
+`npm test` runs the Vitest unit tests (`*.test.ts` / `*.test.mjs` beside the code they test). For page-level changes, also build and inspect the exported HTML in `out/`, or run `npm run dev`. Pull requests run lint, typecheck, tests and `build:snapshot` in `.github/workflows/checks.yml`.
 
 Node version is pinned via `.nvmrc` (`lts/jod`, i.e. Node 22); CI also runs Node 22.
 
@@ -27,11 +29,7 @@ Node version is pinned via `.nvmrc` (`lts/jod`, i.e. Node 22); CI also runs Node
 2. `build` → `npm run generate:og && next build`: generates per-theme OG images into `public/og/themes/`, then statically exports to `out/`.
 3. `postbuild` → `next-sitemap`: writes `out/sitemap.xml` (configured via `next-sitemap.config.cjs`; `outDir` must stay `./out` so the sitemap lands in the deployed artifact, not `public/`).
 
-**To build locally without Notion credentials**, skip the lifecycle hooks and build against the committed `themes.json` snapshot:
-
-```bash
-npm run generate:og && npx next build && npx next-sitemap --config next-sitemap.config.cjs
-```
+**To build locally without Notion credentials**, run `npm run build:snapshot`. It does the same steps against the committed `themes.json` snapshot, skipping the Notion fetch (npm only runs `prebuild` for `build` itself).
 
 (Running `npx next build` alone skips OG generation and the sitemap.)
 

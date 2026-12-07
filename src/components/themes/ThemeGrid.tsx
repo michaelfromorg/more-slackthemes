@@ -1,5 +1,6 @@
 import { RadioGroup } from "@/components/ui/radio-group";
 import { useThemeAnalytics } from "@/hooks/useThemeAnalytics";
+import { movesGridSelection } from "@/lib/keyboard";
 import useThemeStore from "@/store/theme-store";
 import { forwardRef, useCallback, useEffect, useRef, useState } from "react";
 import { FixedSizeList as List } from "react-window";
@@ -59,19 +60,7 @@ export function ThemeGrid() {
   // Handle keyboard navigation
   const handleKeyDown = useCallback(
     (e: KeyboardEvent) => {
-      if (!["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"].includes(e.key))
-        return;
-      // Leave arrows alone while typing (e.g. moving the caret in the search
-      // box), with a modifier held, or when a dialog has focus.
-      const target = e.target as HTMLElement | null;
-      if (
-        e.defaultPrevented ||
-        e.altKey ||
-        e.ctrlKey ||
-        e.metaKey ||
-        target?.closest("input, textarea, select, [contenteditable], [role=dialog]")
-      )
-        return;
+      if (!movesGridSelection(e)) return;
 
       e.preventDefault(); // Prevent page scrolling
 
