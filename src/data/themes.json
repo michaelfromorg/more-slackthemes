@@ -1,5 +1,19 @@
 [
   {
+    "name": "AFC Bournemouth",
+    "systemNavigation": "#1A1A1A",
+    "selectedItems": "#DA291C",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#DA291C",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "soccer"
+    ]
+  },
+  {
     "name": "Afterglow",
     "systemNavigation": "#252525",
     "selectedItems": "#A36B31",
@@ -11,6 +25,34 @@
     "submitterLink": "https://github.com/paracycle/slackthemes",
     "tags": [
       "paracycle"
+    ]
+  },
+  {
+    "name": "Airbnb",
+    "systemNavigation": "#484848",
+    "selectedItems": "#FF5A5F",
+    "presenceIndication": "#00A699",
+    "notifications": "#FC642D",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "company"
+    ]
+  },
+  {
+    "name": "Amazon",
+    "systemNavigation": "#232F3E",
+    "selectedItems": "#FF9900",
+    "presenceIndication": "#00A8E1",
+    "notifications": "#E47911",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "company"
     ]
   },
   {
@@ -56,6 +98,34 @@
     ]
   },
   {
+    "name": "Anthropic",
+    "systemNavigation": "#191919",
+    "selectedItems": "#CC785C",
+    "presenceIndication": "#D4A27F",
+    "notifications": "#CC785C",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "company"
+    ]
+  },
+  {
+    "name": "Apple",
+    "systemNavigation": "#1D1D1F",
+    "selectedItems": "#0071E3",
+    "presenceIndication": "#30D158",
+    "notifications": "#FF3B30",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "company"
+    ]
+  },
+  {
     "name": "Arc",
     "systemNavigation": "#303641",
     "selectedItems": "#5294E2",
@@ -85,6 +155,20 @@
     ]
   },
   {
+    "name": "Arizona Cardinals",
+    "systemNavigation": "#97233F",
+    "selectedItems": "#FFB612",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#000000",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nfl"
+    ]
+  },
+  {
     "name": "Arizona Coyotes",
     "systemNavigation": "#8C2633",
     "selectedItems": "#E2D6B5",
@@ -95,7 +179,22 @@
     "submitterName": "michael",
     "submitterLink": "https://michaeldemar.co",
     "tags": [
-      "nhl"
+      "nhl",
+      "retro"
+    ]
+  },
+  {
+    "name": "Arizona Diamondbacks",
+    "systemNavigation": "#A71930",
+    "selectedItems": "#E3D4AD",
+    "presenceIndication": "#30CED8",
+    "notifications": "#E3D4AD",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mlb"
     ]
   },
   {
@@ -114,8 +213,135 @@
     ]
   },
   {
+    "name": "Arsenal",
+    "systemNavigation": "#EF0107",
+    "selectedItems": "#FFFFFF",
+    "presenceIndication": "#9C824A",
+    "notifications": "#063672",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "soccer"
+    ]
+  },
+  {
+    "name": "Aston Villa",
+    "systemNavigation": "#670E36",
+    "selectedItems": "#95BFE5",
+    "presenceIndication": "#F7C600",
+    "notifications": "#95BFE5",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "soccer"
+    ]
+  },
+  {
+    "name": "Athletics",
+    "systemNavigation": "#003831",
+    "selectedItems": "#EFB21E",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#EFB21E",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mlb"
+    ]
+  },
+  {
+    "name": "Atlanta Braves",
+    "systemNavigation": "#13274F",
+    "selectedItems": "#CE1141",
+    "presenceIndication": "#EAAA00",
+    "notifications": "#CE1141",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mlb"
+    ]
+  },
+  {
+    "name": "Atlanta Dream",
+    "systemNavigation": "#0C2340",
+    "selectedItems": "#E31837",
+    "presenceIndication": "#5091CD",
+    "notifications": "#E31837",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "wnba"
+    ]
+  },
+  {
+    "name": "Atlanta Falcons",
+    "systemNavigation": "#000000",
+    "selectedItems": "#A71930",
+    "presenceIndication": "#A5ACAF",
+    "notifications": "#A71930",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nfl"
+    ]
+  },
+  {
+    "name": "Atlanta Hawks",
+    "systemNavigation": "#C8102E",
+    "selectedItems": "#C1D32F",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#000000",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nba"
+    ]
+  },
+  {
+    "name": "Atlanta United",
+    "systemNavigation": "#80000A",
+    "selectedItems": "#A19060",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#A19060",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mls",
+      "soccer"
+    ]
+  },
+  {
+    "name": "Atlassian",
+    "systemNavigation": "#172B4D",
+    "selectedItems": "#0052CC",
+    "presenceIndication": "#36B37E",
+    "notifications": "#FF5630",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "company"
+    ]
+  },
+  {
     "name": "Atom One Dark",
-    "systemNavigation": "#2F343D",
+    "systemNavigation": "#121417",
     "selectedItems": "#2F343D",
     "presenceIndication": "#98C379",
     "notifications": "#98C379",
@@ -142,11 +368,26 @@
     ]
   },
   {
+    "name": "Austin FC",
+    "systemNavigation": "#000000",
+    "selectedItems": "#00B140",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#00B140",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mls",
+      "soccer"
+    ]
+  },
+  {
     "name": "Autumn",
     "systemNavigation": "#9c2e33",
     "selectedItems": "#E7C12e",
     "presenceIndication": "#ee6030",
-    "notifications": "#9C2E33",
+    "notifications": "#ECB22E",
     "windowGradient": false,
     "darkerSidebars": false,
     "submitterName": "paracycle",
@@ -157,7 +398,7 @@
   },
   {
     "name": "AWA",
-    "systemNavigation": "#333333",
+    "systemNavigation": "#222222",
     "selectedItems": "#444444",
     "presenceIndication": "#38978D",
     "notifications": "#fc7459",
@@ -167,6 +408,20 @@
     "submitterLink": "https://github.com/paracycle/slackthemes",
     "tags": [
       "paracycle"
+    ]
+  },
+  {
+    "name": "Ayu Mirage",
+    "systemNavigation": "#1F2430",
+    "selectedItems": "#FFCC66",
+    "presenceIndication": "#BAE67E",
+    "notifications": "#F28779",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "classic"
     ]
   },
   {
@@ -181,6 +436,34 @@
     "submitterLink": "https://github.com/paracycle/slackthemes",
     "tags": [
       "paracycle"
+    ]
+  },
+  {
+    "name": "Baltimore Orioles",
+    "systemNavigation": "#000000",
+    "selectedItems": "#DF4601",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#DF4601",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mlb"
+    ]
+  },
+  {
+    "name": "Baltimore Ravens",
+    "systemNavigation": "#241773",
+    "selectedItems": "#9E7C0C",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#9E7C0C",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nfl"
     ]
   },
   {
@@ -270,7 +553,7 @@
   },
   {
     "name": "Beaver Builders",
-    "systemNavigation": "#FFB963",
+    "systemNavigation": "#F7941E",
     "selectedItems": "#FFB963",
     "presenceIndication": "#3D0000",
     "notifications": "#507DAA",
@@ -298,7 +581,7 @@
   },
   {
     "name": "Big Red",
-    "systemNavigation": "#BD3737",
+    "systemNavigation": "#754242",
     "selectedItems": "#9C4444",
     "presenceIndication": "#99D04A",
     "notifications": "#DB6668",
@@ -339,6 +622,48 @@
     ]
   },
   {
+    "name": "Boston Celtics",
+    "systemNavigation": "#007A33",
+    "selectedItems": "#BA9653",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#BA9653",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nba"
+    ]
+  },
+  {
+    "name": "Boston Fleet",
+    "systemNavigation": "#154734",
+    "selectedItems": "#C5B783",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#C5B783",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "pwhl"
+    ]
+  },
+  {
+    "name": "Boston Red Sox",
+    "systemNavigation": "#0C2340",
+    "selectedItems": "#BD3039",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#BD3039",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mlb"
+    ]
+  },
+  {
     "name": "Bourbon",
     "systemNavigation": "#CF7C44",
     "selectedItems": "#E89A6B",
@@ -350,6 +675,34 @@
     "submitterLink": "https://github.com/paracycle/slackthemes",
     "tags": [
       "paracycle"
+    ]
+  },
+  {
+    "name": "Brentford",
+    "systemNavigation": "#E30613",
+    "selectedItems": "#000000",
+    "presenceIndication": "#FFB81C",
+    "notifications": "#000000",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "soccer"
+    ]
+  },
+  {
+    "name": "Brighton & Hove Albion",
+    "systemNavigation": "#0057B8",
+    "selectedItems": "#FFFFFF",
+    "presenceIndication": "#FFCD00",
+    "notifications": "#FFCD00",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "soccer"
     ]
   },
   {
@@ -367,6 +720,34 @@
     ]
   },
   {
+    "name": "Brooklyn Nets",
+    "systemNavigation": "#000000",
+    "selectedItems": "#FFFFFF",
+    "presenceIndication": "#777D84",
+    "notifications": "#FFFFFF",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nba"
+    ]
+  },
+  {
+    "name": "Buffalo Bills",
+    "systemNavigation": "#00338D",
+    "selectedItems": "#C60C30",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#C60C30",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nfl"
+    ]
+  },
+  {
     "name": "Buffalo Sabres",
     "systemNavigation": "#002654",
     "selectedItems": "#FCB514",
@@ -378,6 +759,20 @@
     "submitterLink": "https://michaeldemar.co",
     "tags": [
       "nhl"
+    ]
+  },
+  {
+    "name": "Burnley",
+    "systemNavigation": "#6C1D45",
+    "selectedItems": "#99D6EA",
+    "presenceIndication": "#EDE939",
+    "notifications": "#99D6EA",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "soccer"
     ]
   },
   {
@@ -395,6 +790,20 @@
     ]
   },
   {
+    "name": "Canada Day",
+    "systemNavigation": "#D52B1E",
+    "selectedItems": "#FFFFFF",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#000000",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "holiday"
+    ]
+  },
+  {
     "name": "Carolina Hurricanes",
     "systemNavigation": "#CC0000",
     "selectedItems": "#000000",
@@ -406,6 +815,63 @@
     "submitterLink": "https://michaeldemar.co",
     "tags": [
       "nhl"
+    ]
+  },
+  {
+    "name": "Carolina Panthers",
+    "systemNavigation": "#101820",
+    "selectedItems": "#0085CA",
+    "presenceIndication": "#BFC0BF",
+    "notifications": "#0085CA",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nfl"
+    ]
+  },
+  {
+    "name": "Catppuccin Latte",
+    "systemNavigation": "#EFF1F5",
+    "selectedItems": "#8839EF",
+    "presenceIndication": "#40A02B",
+    "notifications": "#D20F39",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "classic"
+    ]
+  },
+  {
+    "name": "Catppuccin Mocha",
+    "systemNavigation": "#1E1E2E",
+    "selectedItems": "#CBA6F7",
+    "presenceIndication": "#A6E3A1",
+    "notifications": "#F38BA8",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "classic"
+    ]
+  },
+  {
+    "name": "CF Montréal",
+    "systemNavigation": "#000000",
+    "selectedItems": "#0033A1",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#0033A1",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mls",
+      "soccer"
     ]
   },
   {
@@ -437,6 +903,63 @@
     ]
   },
   {
+    "name": "Charlotte FC",
+    "systemNavigation": "#1A85C8",
+    "selectedItems": "#000000",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#000000",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mls",
+      "soccer"
+    ]
+  },
+  {
+    "name": "Charlotte Hornets",
+    "systemNavigation": "#1D1160",
+    "selectedItems": "#00788C",
+    "presenceIndication": "#A1A1A4",
+    "notifications": "#00788C",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nba"
+    ]
+  },
+  {
+    "name": "Chelsea",
+    "systemNavigation": "#034694",
+    "selectedItems": "#DBA111",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#DBA111",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "soccer"
+    ]
+  },
+  {
+    "name": "Chicago Bears",
+    "systemNavigation": "#0B162A",
+    "selectedItems": "#C83803",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#C83803",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nfl"
+    ]
+  },
+  {
     "name": "Chicago Blackhawks",
     "systemNavigation": "#CF0A2C",
     "selectedItems": "#000000",
@@ -451,6 +974,20 @@
     ]
   },
   {
+    "name": "Chicago Bulls",
+    "systemNavigation": "#CE1141",
+    "selectedItems": "#000000",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#000000",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nba"
+    ]
+  },
+  {
     "name": "Chicago Cubs",
     "systemNavigation": "#133a94",
     "selectedItems": "#D12325",
@@ -462,6 +999,49 @@
     "submitterLink": "https://github.com/paracycle/slackthemes",
     "tags": [
       "paracycle",
+      "mlb"
+    ]
+  },
+  {
+    "name": "Chicago Fire FC",
+    "systemNavigation": "#AF2626",
+    "selectedItems": "#7CCDEF",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#0A174A",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mls",
+      "soccer"
+    ]
+  },
+  {
+    "name": "Chicago Sky",
+    "systemNavigation": "#418FDE",
+    "selectedItems": "#FFCD00",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#FFCD00",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "wnba"
+    ]
+  },
+  {
+    "name": "Chicago White Sox",
+    "systemNavigation": "#27251F",
+    "selectedItems": "#C4CED4",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#C4CED4",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
       "mlb"
     ]
   },
@@ -490,7 +1070,36 @@
     "submitterName": "paracycle",
     "submitterLink": "https://github.com/paracycle/slackthemes",
     "tags": [
-      "paracycle"
+      "paracycle",
+      "holiday"
+    ]
+  },
+  {
+    "name": "Cincinnati Bengals",
+    "systemNavigation": "#FB4F14",
+    "selectedItems": "#000000",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#000000",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nfl"
+    ]
+  },
+  {
+    "name": "Cincinnati Reds",
+    "systemNavigation": "#C6011F",
+    "selectedItems": "#000000",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#000000",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mlb"
     ]
   },
   {
@@ -518,7 +1127,8 @@
     "submitterName": "paracycle",
     "submitterLink": "https://github.com/paracycle/slackthemes",
     "tags": [
-      "paracycle"
+      "paracycle",
+      "school"
     ]
   },
   {
@@ -537,11 +1147,39 @@
     ]
   },
   {
+    "name": "Cleveland Cavaliers",
+    "systemNavigation": "#860038",
+    "selectedItems": "#FDBB30",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#FDBB30",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nba"
+    ]
+  },
+  {
+    "name": "Cleveland Guardians",
+    "systemNavigation": "#00385D",
+    "selectedItems": "#E50022",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#E50022",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mlb"
+    ]
+  },
+  {
     "name": "Cobalt2",
     "systemNavigation": "#FFC600",
     "selectedItems": "#1D425D",
     "presenceIndication": "#2CDB00",
-    "notifications": "#FFC600",
+    "notifications": "#E01E5A",
     "windowGradient": false,
     "darkerSidebars": false,
     "submitterName": "paracycle",
@@ -593,10 +1231,39 @@
     ]
   },
   {
+    "name": "Colorado Rapids",
+    "systemNavigation": "#960A2C",
+    "selectedItems": "#9CC2EA",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#9CC2EA",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mls",
+      "soccer"
+    ]
+  },
+  {
+    "name": "Colorado Rockies",
+    "systemNavigation": "#333366",
+    "selectedItems": "#C4CED4",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#C4CED4",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mlb"
+    ]
+  },
+  {
     "name": "Columbus Blue Jackets",
     "systemNavigation": "#002654",
     "selectedItems": "#CE1126",
-    "presenceIndication": "#041E42",
+    "presenceIndication": "#FFFFFF",
     "notifications": "#A4A9AD",
     "windowGradient": false,
     "darkerSidebars": false,
@@ -604,6 +1271,35 @@
     "submitterLink": "https://michaeldemar.co",
     "tags": [
       "nhl"
+    ]
+  },
+  {
+    "name": "Columbus Crew",
+    "systemNavigation": "#000000",
+    "selectedItems": "#FEDD00",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#FEDD00",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mls",
+      "soccer"
+    ]
+  },
+  {
+    "name": "Connecticut Sun",
+    "systemNavigation": "#0A2240",
+    "selectedItems": "#F05023",
+    "presenceIndication": "#DC4405",
+    "notifications": "#F05023",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "wnba"
     ]
   },
   {
@@ -649,6 +1345,63 @@
     ]
   },
   {
+    "name": "Crystal Palace",
+    "systemNavigation": "#1B458F",
+    "selectedItems": "#C4122E",
+    "presenceIndication": "#A7A5A6",
+    "notifications": "#C4122E",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "soccer"
+    ]
+  },
+  {
+    "name": "D.C. United",
+    "systemNavigation": "#000000",
+    "selectedItems": "#EF3E42",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#EF3E42",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mls",
+      "soccer"
+    ]
+  },
+  {
+    "name": "Dallas Cowboys",
+    "systemNavigation": "#041E42",
+    "selectedItems": "#869397",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#869397",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nfl"
+    ]
+  },
+  {
+    "name": "Dallas Mavericks",
+    "systemNavigation": "#00538C",
+    "selectedItems": "#B8C4CA",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#B8C4CA",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nba"
+    ]
+  },
+  {
     "name": "Dallas Stars",
     "systemNavigation": "#A7A8AC",
     "selectedItems": "#016F4A",
@@ -661,6 +1414,20 @@
     "tags": [
       "paracycle",
       "nhl"
+    ]
+  },
+  {
+    "name": "Dallas Wings",
+    "systemNavigation": "#002B5C",
+    "selectedItems": "#C4D600",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#C4D600",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "wnba"
     ]
   },
   {
@@ -694,7 +1461,7 @@
   {
     "name": "DD",
     "systemNavigation": "#111111",
-    "selectedItems": "#111111",
+    "selectedItems": "#434343",
     "presenceIndication": "#66DD66",
     "notifications": "#DD666D",
     "windowGradient": false,
@@ -749,7 +1516,7 @@
   },
   {
     "name": "Delta",
-    "systemNavigation": "#434f61",
+    "systemNavigation": "#253346",
     "selectedItems": "#434f61",
     "presenceIndication": "#44DB5E",
     "notifications": "#f72951",
@@ -759,6 +1526,34 @@
     "submitterLink": "https://github.com/paracycle/slackthemes",
     "tags": [
       "paracycle"
+    ]
+  },
+  {
+    "name": "Denver Broncos",
+    "systemNavigation": "#FB4F14",
+    "selectedItems": "#002244",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#002244",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nfl"
+    ]
+  },
+  {
+    "name": "Denver Nuggets",
+    "systemNavigation": "#0E2240",
+    "selectedItems": "#FEC524",
+    "presenceIndication": "#8B2131",
+    "notifications": "#FEC524",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nba"
     ]
   },
   {
@@ -776,6 +1571,34 @@
     ]
   },
   {
+    "name": "Detroit Lions",
+    "systemNavigation": "#0076B6",
+    "selectedItems": "#B0B7BC",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#000000",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nfl"
+    ]
+  },
+  {
+    "name": "Detroit Pistons",
+    "systemNavigation": "#1D42BA",
+    "selectedItems": "#C8102E",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#C8102E",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nba"
+    ]
+  },
+  {
     "name": "Detroit Red Wings",
     "systemNavigation": "#CE1126",
     "selectedItems": "#FFFFFF",
@@ -787,6 +1610,20 @@
     "submitterLink": "https://michaeldemar.co",
     "tags": [
       "nhl"
+    ]
+  },
+  {
+    "name": "Detroit Tigers",
+    "systemNavigation": "#0C2340",
+    "selectedItems": "#FA4616",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#FA4616",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mlb"
     ]
   },
   {
@@ -804,9 +1641,23 @@
     ]
   },
   {
+    "name": "Día de los Muertos",
+    "systemNavigation": "#1B1035",
+    "selectedItems": "#FF6F00",
+    "presenceIndication": "#00C2A8",
+    "notifications": "#E0115F",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "holiday"
+    ]
+  },
+  {
     "name": "Digital Media Solutions",
     "systemNavigation": "#117bcf",
-    "selectedItems": "#467ca2",
+    "selectedItems": "#60AAFF",
     "presenceIndication": "#7DB461",
     "notifications": "#cb4641",
     "windowGradient": false,
@@ -819,7 +1670,7 @@
   },
   {
     "name": "DigitalOcean",
-    "systemNavigation": "#215F8B",
+    "systemNavigation": "#3686BE",
     "selectedItems": "#7DB461",
     "presenceIndication": "#7DB461",
     "notifications": "#215F8B",
@@ -835,7 +1686,7 @@
   {
     "name": "Discord",
     "systemNavigation": "#282b30",
-    "selectedItems": "#282b30",
+    "selectedItems": "#595C62",
     "presenceIndication": "#43b581",
     "notifications": "#7289da",
     "windowGradient": false,
@@ -848,9 +1699,23 @@
     ]
   },
   {
+    "name": "Diwali",
+    "systemNavigation": "#4B0F4F",
+    "selectedItems": "#FF9933",
+    "presenceIndication": "#FFD700",
+    "notifications": "#E0115F",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "holiday"
+    ]
+  },
+  {
     "name": "Dobby Purple",
     "systemNavigation": "#56A656",
-    "selectedItems": "#56a656",
+    "selectedItems": "#287B2F",
     "presenceIndication": "#D0FF00",
     "notifications": "#889100",
     "windowGradient": false,
@@ -905,7 +1770,7 @@
   },
   {
     "name": "Dracula",
-    "systemNavigation": "#44475A",
+    "systemNavigation": "#282A36",
     "selectedItems": "#44475A",
     "presenceIndication": "#50FA7B",
     "notifications": "#FF5555",
@@ -974,6 +1839,20 @@
     "tags": [
       "paracycle",
       "technology"
+    ]
+  },
+  {
+    "name": "Easter",
+    "systemNavigation": "#5E4B8B",
+    "selectedItems": "#F9E79F",
+    "presenceIndication": "#A8E6CF",
+    "notifications": "#FF8FAB",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "holiday"
     ]
   },
   {
@@ -1048,8 +1927,36 @@
     ]
   },
   {
+    "name": "Everforest",
+    "systemNavigation": "#2D353B",
+    "selectedItems": "#A7C080",
+    "presenceIndication": "#83C092",
+    "notifications": "#E67E80",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "classic"
+    ]
+  },
+  {
+    "name": "Everton",
+    "systemNavigation": "#003399",
+    "selectedItems": "#FFFFFF",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#FFFFFF",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "soccer"
+    ]
+  },
+  {
     "name": "Facebook",
-    "systemNavigation": "#38528B",
+    "systemNavigation": "#4E69A2",
     "selectedItems": "#38528B",
     "presenceIndication": "#1FAD38",
     "notifications": "#CD2323",
@@ -1074,7 +1981,52 @@
     "submitterLink": "https://github.com/paracycle/slackthemes",
     "tags": [
       "paracycle",
-      "bundesliga"
+      "bundesliga",
+      "soccer"
+    ]
+  },
+  {
+    "name": "FC Cincinnati",
+    "systemNavigation": "#003087",
+    "selectedItems": "#FE5000",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#FE5000",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mls",
+      "soccer"
+    ]
+  },
+  {
+    "name": "FC Dallas",
+    "systemNavigation": "#2A4076",
+    "selectedItems": "#E81F3E",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#E81F3E",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mls",
+      "soccer"
+    ]
+  },
+  {
+    "name": "Figma",
+    "systemNavigation": "#1E1E1E",
+    "selectedItems": "#A259FF",
+    "presenceIndication": "#0ACF83",
+    "notifications": "#F24E1E",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "company"
     ]
   },
   {
@@ -1163,6 +2115,20 @@
     ]
   },
   {
+    "name": "Fourth of July",
+    "systemNavigation": "#0A3161",
+    "selectedItems": "#B31942",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#B31942",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "holiday"
+    ]
+  },
+  {
     "name": "frame.ai",
     "systemNavigation": "#272e35",
     "selectedItems": "#F26900",
@@ -1193,15 +2159,29 @@
   {
     "name": "Front End Happy Hour",
     "systemNavigation": "#D6D8D7",
-    "selectedItems": "#D6D8D7",
-    "presenceIndication": "#D6D8D7",
-    "notifications": "#D6D8D7",
+    "selectedItems": "#9B9D9C",
+    "presenceIndication": "#2BAC76",
+    "notifications": "#E01E5A",
     "windowGradient": false,
     "darkerSidebars": false,
     "submitterName": "paracycle",
     "submitterLink": "https://github.com/paracycle/slackthemes",
     "tags": [
       "paracycle"
+    ]
+  },
+  {
+    "name": "Fulham",
+    "systemNavigation": "#000000",
+    "selectedItems": "#FFFFFF",
+    "presenceIndication": "#CC0000",
+    "notifications": "#CC0000",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "soccer"
     ]
   },
   {
@@ -1264,9 +2244,23 @@
     ]
   },
   {
+    "name": "GitHub Dark",
+    "systemNavigation": "#0D1117",
+    "selectedItems": "#1F6FEB",
+    "presenceIndication": "#3FB950",
+    "notifications": "#F85149",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "classic"
+    ]
+  },
+  {
     "name": "GitKraken",
     "systemNavigation": "#259692",
-    "selectedItems": "#259692",
+    "selectedItems": "#006C69",
     "presenceIndication": "#ff8800",
     "notifications": "#FF8800",
     "windowGradient": false,
@@ -1294,6 +2288,34 @@
     ]
   },
   {
+    "name": "Golden State Valkyries",
+    "systemNavigation": "#000000",
+    "selectedItems": "#6F42C1",
+    "presenceIndication": "#C0C0C0",
+    "notifications": "#6F42C1",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "wnba"
+    ]
+  },
+  {
+    "name": "Golden State Warriors",
+    "systemNavigation": "#1D428A",
+    "selectedItems": "#FFC72C",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#FFC72C",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nba"
+    ]
+  },
+  {
     "name": "Goodstuff FM",
     "systemNavigation": "#000000",
     "selectedItems": "#DA5647",
@@ -1305,6 +2327,20 @@
     "submitterLink": "https://github.com/paracycle/slackthemes",
     "tags": [
       "paracycle"
+    ]
+  },
+  {
+    "name": "Google",
+    "systemNavigation": "#202124",
+    "selectedItems": "#4285F4",
+    "presenceIndication": "#34A853",
+    "notifications": "#EA4335",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "company"
     ]
   },
   {
@@ -1322,8 +2358,22 @@
     ]
   },
   {
+    "name": "Green Bay Packers",
+    "systemNavigation": "#203731",
+    "selectedItems": "#FFB612",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#FFB612",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nfl"
+    ]
+  },
+  {
     "name": "Green Lantern",
-    "systemNavigation": "#404245",
+    "systemNavigation": "#171717",
     "selectedItems": "#424242",
     "presenceIndication": "#2ECC71",
     "notifications": "#00A362",
@@ -1340,7 +2390,7 @@
     "systemNavigation": "#FD6540",
     "selectedItems": "#393F40",
     "presenceIndication": "#F1F2F4",
-    "notifications": "#FD6540",
+    "notifications": "#ECB22E",
     "windowGradient": false,
     "darkerSidebars": false,
     "submitterName": "paracycle",
@@ -1383,14 +2433,29 @@
     "name": "Halloween",
     "systemNavigation": "#000000",
     "selectedItems": "#ffffff",
-    "presenceIndication": "#000000",
+    "presenceIndication": "#FF7518",
     "notifications": "#736e65",
     "windowGradient": false,
     "darkerSidebars": false,
     "submitterName": "paracycle",
     "submitterLink": "https://github.com/paracycle/slackthemes",
     "tags": [
-      "paracycle"
+      "paracycle",
+      "holiday"
+    ]
+  },
+  {
+    "name": "Hanukkah",
+    "systemNavigation": "#0F3B82",
+    "selectedItems": "#5B8DEF",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#F2C14E",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "holiday"
     ]
   },
   {
@@ -1425,7 +2490,7 @@
     "name": "High Contrast",
     "systemNavigation": "#999999",
     "selectedItems": "#000000",
-    "presenceIndication": "#808080",
+    "presenceIndication": "#ECB22E",
     "notifications": "#000000",
     "windowGradient": false,
     "darkerSidebars": false,
@@ -1492,6 +2557,63 @@
     ]
   },
   {
+    "name": "Houston Astros",
+    "systemNavigation": "#002D62",
+    "selectedItems": "#EB6E1F",
+    "presenceIndication": "#F4911E",
+    "notifications": "#EB6E1F",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mlb"
+    ]
+  },
+  {
+    "name": "Houston Dynamo",
+    "systemNavigation": "#101820",
+    "selectedItems": "#FF6B00",
+    "presenceIndication": "#8DC8E8",
+    "notifications": "#FF6B00",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mls",
+      "soccer"
+    ]
+  },
+  {
+    "name": "Houston Rockets",
+    "systemNavigation": "#CE1141",
+    "selectedItems": "#C4CED4",
+    "presenceIndication": "#C4CED4",
+    "notifications": "#000000",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nba"
+    ]
+  },
+  {
+    "name": "Houston Texans",
+    "systemNavigation": "#03202F",
+    "selectedItems": "#A71930",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#A71930",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nfl"
+    ]
+  },
+  {
     "name": "Hummingbird",
     "systemNavigation": "#2F343B",
     "selectedItems": "#FD7532",
@@ -1503,6 +2625,48 @@
     "submitterLink": "https://github.com/paracycle/slackthemes",
     "tags": [
       "paracycle"
+    ]
+  },
+  {
+    "name": "Indiana Fever",
+    "systemNavigation": "#002D62",
+    "selectedItems": "#E03A3E",
+    "presenceIndication": "#FFD520",
+    "notifications": "#E03A3E",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "wnba"
+    ]
+  },
+  {
+    "name": "Indiana Pacers",
+    "systemNavigation": "#002D62",
+    "selectedItems": "#FDBB30",
+    "presenceIndication": "#BEC0C2",
+    "notifications": "#FDBB30",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nba"
+    ]
+  },
+  {
+    "name": "Indianapolis Colts",
+    "systemNavigation": "#002C5F",
+    "selectedItems": "#A2AAAD",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#A2AAAD",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nfl"
     ]
   },
   {
@@ -1545,6 +2709,35 @@
     "submitterLink": "https://github.com/paracycle/slackthemes",
     "tags": [
       "paracycle"
+    ]
+  },
+  {
+    "name": "Inter Miami",
+    "systemNavigation": "#231F20",
+    "selectedItems": "#F7B5CD",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#F7B5CD",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mls",
+      "soccer"
+    ]
+  },
+  {
+    "name": "Jacksonville Jaguars",
+    "systemNavigation": "#101820",
+    "selectedItems": "#006778",
+    "presenceIndication": "#D7A22A",
+    "notifications": "#D7A22A",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nfl"
     ]
   },
   {
@@ -1591,6 +2784,20 @@
     ]
   },
   {
+    "name": "Kanagawa",
+    "systemNavigation": "#1F1F28",
+    "selectedItems": "#7E9CD8",
+    "presenceIndication": "#98BB6C",
+    "notifications": "#E82424",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "classic"
+    ]
+  },
+  {
     "name": "Kansas City Chiefs",
     "systemNavigation": "#A51815",
     "selectedItems": "#FFFFFF",
@@ -1601,7 +2808,22 @@
     "submitterName": "paracycle",
     "submitterLink": "https://github.com/paracycle/slackthemes",
     "tags": [
-      "paracycle"
+      "paracycle",
+      "nfl"
+    ]
+  },
+  {
+    "name": "Kansas City Royals",
+    "systemNavigation": "#004687",
+    "selectedItems": "#BD9B60",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#BD9B60",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mlb"
     ]
   },
   {
@@ -1621,7 +2843,7 @@
   {
     "name": "Kayako Minimal",
     "systemNavigation": "#312a3c",
-    "selectedItems": "#312A3C",
+    "selectedItems": "#5F576B",
     "presenceIndication": "#F58D8C",
     "notifications": "#F58D8C",
     "windowGradient": false,
@@ -1678,7 +2900,7 @@
   {
     "name": "KKTOWN",
     "systemNavigation": "#FFffff",
-    "selectedItems": "#FFffff",
+    "selectedItems": "#B8B8B8",
     "presenceIndication": "#17B5DA",
     "notifications": "#17B5DA",
     "windowGradient": false,
@@ -1704,6 +2926,50 @@
     ]
   },
   {
+    "name": "LA Clippers",
+    "systemNavigation": "#1D428A",
+    "selectedItems": "#C8102E",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#C8102E",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nba"
+    ]
+  },
+  {
+    "name": "LA Galaxy",
+    "systemNavigation": "#00245D",
+    "selectedItems": "#FFD200",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#FFD200",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mls",
+      "soccer"
+    ]
+  },
+  {
+    "name": "LAFC",
+    "systemNavigation": "#000000",
+    "selectedItems": "#C39E6D",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#C39E6D",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mls",
+      "soccer"
+    ]
+  },
+  {
     "name": "Laravel",
     "systemNavigation": "#F56262",
     "selectedItems": "#424242",
@@ -1720,8 +2986,8 @@
   {
     "name": "Laravel Light",
     "systemNavigation": "#FB503B",
-    "selectedItems": "#FB503B",
-    "presenceIndication": "#FB503B",
+    "selectedItems": "#C61715",
+    "presenceIndication": "#2BAC76",
     "notifications": "#424242",
     "windowGradient": false,
     "darkerSidebars": false,
@@ -1729,6 +2995,34 @@
     "submitterLink": "https://github.com/paracycle/slackthemes",
     "tags": [
       "paracycle"
+    ]
+  },
+  {
+    "name": "Las Vegas Aces",
+    "systemNavigation": "#000000",
+    "selectedItems": "#A7A8AA",
+    "presenceIndication": "#BA0C2F",
+    "notifications": "#BA0C2F",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "wnba"
+    ]
+  },
+  {
+    "name": "Las Vegas Raiders",
+    "systemNavigation": "#000000",
+    "selectedItems": "#A5ACAF",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#A5ACAF",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nfl"
     ]
   },
   {
@@ -1760,6 +3054,20 @@
     ]
   },
   {
+    "name": "Leeds United",
+    "systemNavigation": "#1D428A",
+    "selectedItems": "#FFCD00",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#FFCD00",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "soccer"
+    ]
+  },
+  {
     "name": "Librato",
     "systemNavigation": "#555555",
     "selectedItems": "#0F80AA",
@@ -1778,7 +3086,7 @@
     "systemNavigation": "#7D949E",
     "selectedItems": "#FFFFFF",
     "presenceIndication": "#B3FF00",
-    "notifications": "#748991",
+    "notifications": "#E01E5A",
     "windowGradient": false,
     "darkerSidebars": false,
     "submitterName": "paracycle",
@@ -1789,7 +3097,7 @@
   },
   {
     "name": "Lightning",
-    "systemNavigation": "#e0e5ee",
+    "systemNavigation": "#f4f6f9",
     "selectedItems": "#d8edff",
     "presenceIndication": "#4bca81",
     "notifications": "#c23934",
@@ -1799,6 +3107,20 @@
     "submitterLink": "https://github.com/paracycle/slackthemes",
     "tags": [
       "paracycle"
+    ]
+  },
+  {
+    "name": "Linear",
+    "systemNavigation": "#08090A",
+    "selectedItems": "#5E6AD2",
+    "presenceIndication": "#4CB782",
+    "notifications": "#EB5757",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "company"
     ]
   },
   {
@@ -1816,6 +3138,62 @@
     ]
   },
   {
+    "name": "Liverpool",
+    "systemNavigation": "#C8102E",
+    "selectedItems": "#F6EB61",
+    "presenceIndication": "#00B2A9",
+    "notifications": "#F6EB61",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "soccer"
+    ]
+  },
+  {
+    "name": "Los Angeles Angels",
+    "systemNavigation": "#BA0021",
+    "selectedItems": "#003263",
+    "presenceIndication": "#C4CED4",
+    "notifications": "#003263",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mlb"
+    ]
+  },
+  {
+    "name": "Los Angeles Chargers",
+    "systemNavigation": "#0080C6",
+    "selectedItems": "#FFC20E",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#FFC20E",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nfl"
+    ]
+  },
+  {
+    "name": "Los Angeles Dodgers",
+    "systemNavigation": "#005A9C",
+    "selectedItems": "#EF3E42",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#EF3E42",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mlb"
+    ]
+  },
+  {
     "name": "Los Angeles Kings",
     "systemNavigation": "#111111",
     "selectedItems": "#A2AAAD",
@@ -1827,6 +3205,48 @@
     "submitterLink": "https://michaeldemar.co",
     "tags": [
       "nhl"
+    ]
+  },
+  {
+    "name": "Los Angeles Lakers",
+    "systemNavigation": "#552583",
+    "selectedItems": "#FDB927",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#FDB927",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nba"
+    ]
+  },
+  {
+    "name": "Los Angeles Rams",
+    "systemNavigation": "#003594",
+    "selectedItems": "#FFA300",
+    "presenceIndication": "#FFD100",
+    "notifications": "#FFA300",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nfl"
+    ]
+  },
+  {
+    "name": "Los Angeles Sparks",
+    "systemNavigation": "#552583",
+    "selectedItems": "#FDB927",
+    "presenceIndication": "#00A9CE",
+    "notifications": "#FDB927",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "wnba"
     ]
   },
   {
@@ -1844,9 +3264,23 @@
     ]
   },
   {
+    "name": "Lunar New Year",
+    "systemNavigation": "#9E1B1B",
+    "selectedItems": "#F2C14E",
+    "presenceIndication": "#FFD700",
+    "notifications": "#F2C14E",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "holiday"
+    ]
+  },
+  {
     "name": "macOs",
     "systemNavigation": "#DAD8DA",
-    "selectedItems": "#D3DFE3",
+    "selectedItems": "#9F9D9F",
     "presenceIndication": "#1682FB",
     "notifications": "#34C749",
     "windowGradient": false,
@@ -1886,9 +3320,37 @@
     ]
   },
   {
+    "name": "Manchester City",
+    "systemNavigation": "#1C2C5B",
+    "selectedItems": "#6CABDD",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#6CABDD",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "soccer"
+    ]
+  },
+  {
+    "name": "Manchester United",
+    "systemNavigation": "#DA291C",
+    "selectedItems": "#FBE122",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#000000",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "soccer"
+    ]
+  },
+  {
     "name": "Material",
     "systemNavigation": "#263238",
-    "selectedItems": "#263238",
+    "selectedItems": "#536066",
     "presenceIndication": "#40c4ff",
     "notifications": "#ff5252",
     "windowGradient": false,
@@ -1944,7 +3406,7 @@
   {
     "name": "Material Indigo",
     "systemNavigation": "#303F9F",
-    "selectedItems": "#303F9F",
+    "selectedItems": "#666AD1",
     "presenceIndication": "#B2FF59",
     "notifications": "#9FA8DA",
     "windowGradient": false,
@@ -1970,6 +3432,20 @@
     ]
   },
   {
+    "name": "McGill University",
+    "systemNavigation": "#ED1B2F",
+    "selectedItems": "#FFFFFF",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#231F20",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "school"
+    ]
+  },
+  {
     "name": "Mean Green",
     "systemNavigation": "#19780C",
     "selectedItems": "#070708",
@@ -1984,11 +3460,25 @@
     ]
   },
   {
+    "name": "Memphis Grizzlies",
+    "systemNavigation": "#12173F",
+    "selectedItems": "#5D76A9",
+    "presenceIndication": "#F5B112",
+    "notifications": "#F5B112",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nba"
+    ]
+  },
+  {
     "name": "MetaFilter",
     "systemNavigation": "#267aaf",
     "selectedItems": "#7DB461",
     "presenceIndication": "#7DB461",
-    "notifications": "#215F8B",
+    "notifications": "#E01E5A",
     "windowGradient": false,
     "darkerSidebars": false,
     "submitterName": "paracycle",
@@ -1999,7 +3489,7 @@
   },
   {
     "name": "Metal Blue",
-    "systemNavigation": "#4D5561",
+    "systemNavigation": "#36414C",
     "selectedItems": "#515C6B",
     "presenceIndication": "#B3CAF0",
     "notifications": "#8097BD",
@@ -2009,6 +3499,62 @@
     "submitterLink": "https://github.com/paracycle/slackthemes",
     "tags": [
       "paracycle"
+    ]
+  },
+  {
+    "name": "Miami Dolphins",
+    "systemNavigation": "#008E97",
+    "selectedItems": "#FC4C02",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#FC4C02",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nfl"
+    ]
+  },
+  {
+    "name": "Miami Heat",
+    "systemNavigation": "#000000",
+    "selectedItems": "#98002E",
+    "presenceIndication": "#F9A01B",
+    "notifications": "#98002E",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nba"
+    ]
+  },
+  {
+    "name": "Miami Marlins",
+    "systemNavigation": "#000000",
+    "selectedItems": "#00A3E0",
+    "presenceIndication": "#EF3340",
+    "notifications": "#EF3340",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mlb"
+    ]
+  },
+  {
+    "name": "Microsoft",
+    "systemNavigation": "#2F2F2F",
+    "selectedItems": "#00A4EF",
+    "presenceIndication": "#7FBA00",
+    "notifications": "#F25022",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "company"
     ]
   },
   {
@@ -2040,11 +3586,39 @@
     ]
   },
   {
+    "name": "Milwaukee Brewers",
+    "systemNavigation": "#12284B",
+    "selectedItems": "#FFC52F",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#FFC52F",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mlb"
+    ]
+  },
+  {
+    "name": "Milwaukee Bucks",
+    "systemNavigation": "#00471B",
+    "selectedItems": "#EEE1C6",
+    "presenceIndication": "#0077C0",
+    "notifications": "#EEE1C6",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nba"
+    ]
+  },
+  {
     "name": "Milwaukee Dark",
     "systemNavigation": "#00A8E1",
     "selectedItems": "#F7A800",
-    "presenceIndication": "#00A8E1",
-    "notifications": "#00A8E1",
+    "presenceIndication": "#2BAC76",
+    "notifications": "#E01E5A",
     "windowGradient": false,
     "darkerSidebars": false,
     "submitterName": "paracycle",
@@ -2058,7 +3632,7 @@
     "systemNavigation": "#00A8E1",
     "selectedItems": "#0D2240",
     "presenceIndication": "#F7A800",
-    "notifications": "#00A8E1",
+    "notifications": "#E01E5A",
     "windowGradient": false,
     "darkerSidebars": false,
     "submitterName": "paracycle",
@@ -2072,13 +3646,98 @@
     "systemNavigation": "#0D2240",
     "selectedItems": "#F7A800",
     "presenceIndication": "#F7A800",
-    "notifications": "#0D2240",
+    "notifications": "#E01E5A",
     "windowGradient": false,
     "darkerSidebars": false,
     "submitterName": "paracycle",
     "submitterLink": "https://github.com/paracycle/slackthemes",
     "tags": [
       "paracycle"
+    ]
+  },
+  {
+    "name": "Minnesota Frost",
+    "systemNavigation": "#2E1A47",
+    "selectedItems": "#A9C5E8",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#A9C5E8",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "pwhl"
+    ]
+  },
+  {
+    "name": "Minnesota Lynx",
+    "systemNavigation": "#236192",
+    "selectedItems": "#78BE20",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#0C2340",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "wnba"
+    ]
+  },
+  {
+    "name": "Minnesota Timberwolves",
+    "systemNavigation": "#0C2340",
+    "selectedItems": "#236192",
+    "presenceIndication": "#78BE20",
+    "notifications": "#78BE20",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nba"
+    ]
+  },
+  {
+    "name": "Minnesota Twins",
+    "systemNavigation": "#002B5C",
+    "selectedItems": "#D31145",
+    "presenceIndication": "#CFAC7A",
+    "notifications": "#D31145",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mlb"
+    ]
+  },
+  {
+    "name": "Minnesota United",
+    "systemNavigation": "#231F20",
+    "selectedItems": "#8CD2F4",
+    "presenceIndication": "#E4E5E6",
+    "notifications": "#8CD2F4",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mls",
+      "soccer"
+    ]
+  },
+  {
+    "name": "Minnesota Vikings",
+    "systemNavigation": "#4F2683",
+    "selectedItems": "#FFC62F",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#FFC62F",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nfl"
     ]
   },
   {
@@ -2194,6 +3853,20 @@
     ]
   },
   {
+    "name": "Montréal Victoire",
+    "systemNavigation": "#862633",
+    "selectedItems": "#FFFFFF",
+    "presenceIndication": "#D8C8A8",
+    "notifications": "#FFFFFF",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "pwhl"
+    ]
+  },
+  {
     "name": "Monument",
     "systemNavigation": "#076570",
     "selectedItems": "#F79F66",
@@ -2264,11 +3937,26 @@
     ]
   },
   {
+    "name": "Nashville SC",
+    "systemNavigation": "#1F1646",
+    "selectedItems": "#ECE83A",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#ECE83A",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mls",
+      "soccer"
+    ]
+  },
+  {
     "name": "Netflix",
     "systemNavigation": "#8E0E00",
-    "selectedItems": "#8E0E00",
-    "presenceIndication": "#B01D0C",
-    "notifications": "#8E0E00",
+    "selectedItems": "#C5462B",
+    "presenceIndication": "#2BAC76",
+    "notifications": "#ECB22E",
     "windowGradient": false,
     "darkerSidebars": false,
     "submitterName": "paracycle",
@@ -2276,6 +3964,35 @@
     "tags": [
       "paracycle",
       "company"
+    ]
+  },
+  {
+    "name": "New England Patriots",
+    "systemNavigation": "#002244",
+    "selectedItems": "#C60C30",
+    "presenceIndication": "#B0B7BC",
+    "notifications": "#C60C30",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nfl"
+    ]
+  },
+  {
+    "name": "New England Revolution",
+    "systemNavigation": "#0A2240",
+    "selectedItems": "#CE0E2D",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#CE0E2D",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mls",
+      "soccer"
     ]
   },
   {
@@ -2293,6 +4010,77 @@
     ]
   },
   {
+    "name": "New Orleans Pelicans",
+    "systemNavigation": "#0C2340",
+    "selectedItems": "#C8102E",
+    "presenceIndication": "#85714D",
+    "notifications": "#C8102E",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nba"
+    ]
+  },
+  {
+    "name": "New Orleans Saints",
+    "systemNavigation": "#101820",
+    "selectedItems": "#D3BC8D",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#D3BC8D",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nfl"
+    ]
+  },
+  {
+    "name": "New Year's Eve",
+    "systemNavigation": "#0B1026",
+    "selectedItems": "#D4AF37",
+    "presenceIndication": "#F5F5F5",
+    "notifications": "#C0C0C0",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "holiday"
+    ]
+  },
+  {
+    "name": "New York City FC",
+    "systemNavigation": "#041E42",
+    "selectedItems": "#6CACE4",
+    "presenceIndication": "#F15524",
+    "notifications": "#F15524",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mls",
+      "soccer"
+    ]
+  },
+  {
+    "name": "New York Giants",
+    "systemNavigation": "#0B2265",
+    "selectedItems": "#A71930",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#A71930",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nfl"
+    ]
+  },
+  {
     "name": "New York Islanders",
     "systemNavigation": "#00539B",
     "selectedItems": "#F47D30",
@@ -2304,6 +4092,62 @@
     "submitterLink": "https://michaeldemar.co",
     "tags": [
       "nhl"
+    ]
+  },
+  {
+    "name": "New York Jets",
+    "systemNavigation": "#125740",
+    "selectedItems": "#FFFFFF",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#000000",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nfl"
+    ]
+  },
+  {
+    "name": "New York Knicks",
+    "systemNavigation": "#006BB6",
+    "selectedItems": "#F58426",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#F58426",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nba"
+    ]
+  },
+  {
+    "name": "New York Liberty",
+    "systemNavigation": "#000000",
+    "selectedItems": "#6ECEB2",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#6ECEB2",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "wnba"
+    ]
+  },
+  {
+    "name": "New York Mets",
+    "systemNavigation": "#002D72",
+    "selectedItems": "#FF5910",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#FF5910",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mlb"
     ]
   },
   {
@@ -2321,6 +4165,63 @@
     ]
   },
   {
+    "name": "New York Red Bulls",
+    "systemNavigation": "#23326A",
+    "selectedItems": "#ED1E36",
+    "presenceIndication": "#FFC72C",
+    "notifications": "#ED1E36",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mls",
+      "soccer"
+    ]
+  },
+  {
+    "name": "New York Sirens",
+    "systemNavigation": "#00807C",
+    "selectedItems": "#0C2340",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#0C2340",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "pwhl"
+    ]
+  },
+  {
+    "name": "New York Yankees",
+    "systemNavigation": "#0C2340",
+    "selectedItems": "#C4CED3",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#C4CED3",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mlb"
+    ]
+  },
+  {
+    "name": "Newcastle United",
+    "systemNavigation": "#241F20",
+    "selectedItems": "#FFFFFF",
+    "presenceIndication": "#41B6E6",
+    "notifications": "#41B6E6",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "soccer"
+    ]
+  },
+  {
     "name": "newride.tech",
     "systemNavigation": "#000000",
     "selectedItems": "#355C7D",
@@ -2332,6 +4233,20 @@
     "submitterLink": "https://github.com/paracycle/slackthemes",
     "tags": [
       "paracycle"
+    ]
+  },
+  {
+    "name": "Night Owl",
+    "systemNavigation": "#011627",
+    "selectedItems": "#82AAFF",
+    "presenceIndication": "#22DA6E",
+    "notifications": "#EF5350",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "classic"
     ]
   },
   {
@@ -2386,12 +4301,28 @@
     "darkerSidebars": false,
     "submitterName": "",
     "submitterLink": "",
-    "tags": []
+    "tags": [
+      "company"
+    ]
+  },
+  {
+    "name": "Nottingham Forest",
+    "systemNavigation": "#DD0000",
+    "selectedItems": "#FFFFFF",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#000000",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "soccer"
+    ]
   },
   {
     "name": "Numix",
     "systemNavigation": "#2d2d2d",
-    "selectedItems": "#2d2d2d",
+    "selectedItems": "#5A5A5A",
     "presenceIndication": "#d64937",
     "notifications": "#d64937",
     "windowGradient": false,
@@ -2417,6 +4348,20 @@
     ]
   },
   {
+    "name": "Oklahoma City Thunder",
+    "systemNavigation": "#007AC1",
+    "selectedItems": "#EF3B24",
+    "presenceIndication": "#FDBB30",
+    "notifications": "#EF3B24",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nba"
+    ]
+  },
+  {
     "name": "Oktavilla",
     "systemNavigation": "#F9F6F1",
     "selectedItems": "#FF3300",
@@ -2433,7 +4378,7 @@
   {
     "name": "One Dark",
     "systemNavigation": "#272C33",
-    "selectedItems": "#31363F",
+    "selectedItems": "#585D65",
     "presenceIndication": "#20B684",
     "notifications": "#528BFF",
     "windowGradient": false,
@@ -2443,6 +4388,20 @@
     "tags": [
       "paracycle",
       "classic"
+    ]
+  },
+  {
+    "name": "OpenAI",
+    "systemNavigation": "#0D0D0D",
+    "selectedItems": "#10A37F",
+    "presenceIndication": "#10A37F",
+    "notifications": "#FFFFFF",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "company"
     ]
   },
   {
@@ -2460,17 +4419,60 @@
     ]
   },
   {
+    "name": "Orlando City",
+    "systemNavigation": "#633492",
+    "selectedItems": "#FDE192",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#FDE192",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mls",
+      "soccer"
+    ]
+  },
+  {
+    "name": "Orlando Magic",
+    "systemNavigation": "#0077C0",
+    "selectedItems": "#C4CED4",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#000000",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nba"
+    ]
+  },
+  {
     "name": "osTicket",
     "systemNavigation": "#F99A3F",
-    "selectedItems": "#F99A3F",
+    "selectedItems": "#C16B07",
     "presenceIndication": "#FFFFFF",
-    "notifications": "#F9A55A",
+    "notifications": "#E01E5A",
     "windowGradient": false,
     "darkerSidebars": false,
     "submitterName": "paracycle",
     "submitterLink": "https://github.com/paracycle/slackthemes",
     "tags": [
       "paracycle"
+    ]
+  },
+  {
+    "name": "Ottawa Charge",
+    "systemNavigation": "#A6192E",
+    "selectedItems": "#000000",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#000000",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "pwhl"
     ]
   },
   {
@@ -2516,6 +4518,34 @@
     ]
   },
   {
+    "name": "Philadelphia 76ers",
+    "systemNavigation": "#006BB6",
+    "selectedItems": "#ED174C",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#ED174C",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nba"
+    ]
+  },
+  {
+    "name": "Philadelphia Eagles",
+    "systemNavigation": "#004C54",
+    "selectedItems": "#A5ACAF",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#ACC0C6",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nfl"
+    ]
+  },
+  {
     "name": "Philadelphia Flyers",
     "systemNavigation": "#F74902",
     "selectedItems": "#000000",
@@ -2527,6 +4557,63 @@
     "submitterLink": "https://michaeldemar.co",
     "tags": [
       "nhl"
+    ]
+  },
+  {
+    "name": "Philadelphia Phillies",
+    "systemNavigation": "#E81828",
+    "selectedItems": "#002D72",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#002D72",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mlb"
+    ]
+  },
+  {
+    "name": "Philadelphia Union",
+    "systemNavigation": "#071B2C",
+    "selectedItems": "#B19B69",
+    "presenceIndication": "#2592C6",
+    "notifications": "#B19B69",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mls",
+      "soccer"
+    ]
+  },
+  {
+    "name": "Phoenix Mercury",
+    "systemNavigation": "#201747",
+    "selectedItems": "#CB6015",
+    "presenceIndication": "#E56020",
+    "notifications": "#CB6015",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "wnba"
+    ]
+  },
+  {
+    "name": "Phoenix Suns",
+    "systemNavigation": "#1D1160",
+    "selectedItems": "#E56020",
+    "presenceIndication": "#F9AD1B",
+    "notifications": "#E56020",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nba"
     ]
   },
   {
@@ -2546,7 +4633,7 @@
   {
     "name": "Photon",
     "systemNavigation": "#dddddd",
-    "selectedItems": "#dddddd",
+    "selectedItems": "#A2A2A2",
     "presenceIndication": "#ff6600",
     "notifications": "#ff6600",
     "windowGradient": false,
@@ -2559,7 +4646,7 @@
   },
   {
     "name": "PHP",
-    "systemNavigation": "#4F5B93",
+    "systemNavigation": "#8892BF",
     "selectedItems": "#4F5B93",
     "presenceIndication": "#4F5B93",
     "notifications": "#F15340",
@@ -2602,8 +4689,36 @@
     ]
   },
   {
+    "name": "Pittsburgh Pirates",
+    "systemNavigation": "#27251F",
+    "selectedItems": "#FDB827",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#FDB827",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mlb"
+    ]
+  },
+  {
+    "name": "Pittsburgh Steelers",
+    "systemNavigation": "#101820",
+    "selectedItems": "#FFB612",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#FFB612",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nfl"
+    ]
+  },
+  {
     "name": "PlayStation",
-    "systemNavigation": "#0072CE",
+    "systemNavigation": "#173f85",
     "selectedItems": "#0072ce",
     "presenceIndication": "#FFDA00",
     "notifications": "#FFDA00",
@@ -2648,7 +4763,7 @@
   },
   {
     "name": "Polygon",
-    "systemNavigation": "#920A3D",
+    "systemNavigation": "#C10048",
     "selectedItems": "#2E0002",
     "presenceIndication": "#FFFFFF",
     "notifications": "#610A29",
@@ -2675,6 +4790,35 @@
     ]
   },
   {
+    "name": "Portland Timbers",
+    "systemNavigation": "#004812",
+    "selectedItems": "#D69A00",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#D69A00",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mls",
+      "soccer"
+    ]
+  },
+  {
+    "name": "Portland Trail Blazers",
+    "systemNavigation": "#000000",
+    "selectedItems": "#E03A3E",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#E03A3E",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nba"
+    ]
+  },
+  {
     "name": "PouchDB",
     "systemNavigation": "#EEEEEE",
     "selectedItems": "#FA3649",
@@ -2687,6 +4831,20 @@
     "tags": [
       "paracycle",
       "technology"
+    ]
+  },
+  {
+    "name": "Pride",
+    "systemNavigation": "#2D2D2D",
+    "selectedItems": "#E40303",
+    "presenceIndication": "#008026",
+    "notifications": "#FF8C00",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "holiday"
     ]
   },
   {
@@ -2720,7 +4878,7 @@
   {
     "name": "Put.io",
     "systemNavigation": "#FDCE45",
-    "selectedItems": "#FDCE45",
+    "selectedItems": "#BB9400",
     "presenceIndication": "#1FAE7D",
     "notifications": "#1FAE7D",
     "windowGradient": false,
@@ -2733,7 +4891,7 @@
   },
   {
     "name": "Python",
-    "systemNavigation": "#FFD43B",
+    "systemNavigation": "#306998",
     "selectedItems": "#FFD43B",
     "presenceIndication": "#FFE873",
     "notifications": "#FFD43B",
@@ -2749,7 +4907,7 @@
   {
     "name": "Railway Clock",
     "systemNavigation": "#FFFFFF",
-    "selectedItems": "#E0E0E0",
+    "selectedItems": "#B8B8B8",
     "presenceIndication": "#E1382F",
     "notifications": "#E1382F",
     "windowGradient": false,
@@ -2758,6 +4916,21 @@
     "submitterLink": "https://github.com/paracycle/slackthemes",
     "tags": [
       "paracycle"
+    ]
+  },
+  {
+    "name": "Real Salt Lake",
+    "systemNavigation": "#B30838",
+    "selectedItems": "#013A81",
+    "presenceIndication": "#DAA900",
+    "notifications": "#DAA900",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mls",
+      "soccer"
     ]
   },
   {
@@ -2776,7 +4949,7 @@
   },
   {
     "name": "Reddit",
-    "systemNavigation": "#CEE3F8",
+    "systemNavigation": "#F7F7F7",
     "selectedItems": "#B3CCE6",
     "presenceIndication": "#38978D",
     "notifications": "#FF7500",
@@ -2804,6 +4977,34 @@
     ]
   },
   {
+    "name": "Rosé Pine",
+    "systemNavigation": "#191724",
+    "selectedItems": "#C4A7E7",
+    "presenceIndication": "#9CCFD8",
+    "notifications": "#EB6F92",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "classic"
+    ]
+  },
+  {
+    "name": "Rosé Pine Dawn",
+    "systemNavigation": "#FAF4ED",
+    "selectedItems": "#907AA9",
+    "presenceIndication": "#56949F",
+    "notifications": "#B4637A",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "classic"
+    ]
+  },
+  {
     "name": "RubyConf",
     "systemNavigation": "#C10800",
     "selectedItems": "#FFB400",
@@ -2818,6 +5019,20 @@
     ]
   },
   {
+    "name": "Sacramento Kings",
+    "systemNavigation": "#5A2D81",
+    "selectedItems": "#63727A",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#63727A",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nba"
+    ]
+  },
+  {
     "name": "Saiku Analytics",
     "systemNavigation": "#AE1817",
     "selectedItems": "#232323",
@@ -2829,6 +5044,77 @@
     "submitterLink": "https://github.com/paracycle/slackthemes",
     "tags": [
       "paracycle"
+    ]
+  },
+  {
+    "name": "San Antonio Spurs",
+    "systemNavigation": "#000000",
+    "selectedItems": "#C4CED4",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#C4CED4",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nba"
+    ]
+  },
+  {
+    "name": "San Diego Padres",
+    "systemNavigation": "#2F241D",
+    "selectedItems": "#FFC425",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#FFC425",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mlb"
+    ]
+  },
+  {
+    "name": "San Francisco 49ers",
+    "systemNavigation": "#AA0000",
+    "selectedItems": "#B3995D",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#B3995D",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nfl"
+    ]
+  },
+  {
+    "name": "San Francisco Giants",
+    "systemNavigation": "#27251F",
+    "selectedItems": "#FD5A1E",
+    "presenceIndication": "#EFD19F",
+    "notifications": "#FD5A1E",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mlb"
+    ]
+  },
+  {
+    "name": "San Jose Earthquakes",
+    "systemNavigation": "#0067B1",
+    "selectedItems": "#000000",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#E31837",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mls",
+      "soccer"
     ]
   },
   {
@@ -2871,6 +5157,63 @@
     "submitterLink": "https://michaeldemar.co",
     "tags": [
       "nhl"
+    ]
+  },
+  {
+    "name": "Seattle Mariners",
+    "systemNavigation": "#0C2C56",
+    "selectedItems": "#005C5C",
+    "presenceIndication": "#C4CED4",
+    "notifications": "#D50032",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mlb"
+    ]
+  },
+  {
+    "name": "Seattle Seahawks",
+    "systemNavigation": "#002244",
+    "selectedItems": "#69BE28",
+    "presenceIndication": "#A5ACAF",
+    "notifications": "#69BE28",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nfl"
+    ]
+  },
+  {
+    "name": "Seattle Sounders",
+    "systemNavigation": "#236192",
+    "selectedItems": "#5D9741",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#5D9741",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mls",
+      "soccer"
+    ]
+  },
+  {
+    "name": "Seattle Storm",
+    "systemNavigation": "#2C5234",
+    "selectedItems": "#FEE11A",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#FEE11A",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "wnba"
     ]
   },
   {
@@ -2948,7 +5291,7 @@
   {
     "name": "Slack White",
     "systemNavigation": "#FFFFFF",
-    "selectedItems": "#FFFFFF",
+    "selectedItems": "#B8B8B8",
     "presenceIndication": "#93CC93",
     "notifications": "#2288CC",
     "windowGradient": false,
@@ -3075,7 +5418,7 @@
   {
     "name": "Son of Obsidian",
     "systemNavigation": "#2F393C",
-    "selectedItems": "#293134",
+    "selectedItems": "#5D676B",
     "presenceIndication": "#EC7600",
     "notifications": "#EC7600",
     "windowGradient": false,
@@ -3098,6 +5441,21 @@
     "submitterLink": "https://github.com/paracycle/slackthemes",
     "tags": [
       "paracycle"
+    ]
+  },
+  {
+    "name": "Sporting Kansas City",
+    "systemNavigation": "#0C2340",
+    "selectedItems": "#91B0D5",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#91B0D5",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mls",
+      "soccer"
     ]
   },
   {
@@ -3162,13 +5520,56 @@
     "systemNavigation": "#002F87",
     "selectedItems": "#FCB514",
     "presenceIndication": "#FFFFFF",
-    "notifications": "#002F87",
+    "notifications": "#FCB514",
     "windowGradient": false,
     "darkerSidebars": false,
     "submitterName": "michael",
     "submitterLink": "https://michaeldemar.co",
     "tags": [
       "nhl"
+    ]
+  },
+  {
+    "name": "St. Louis Cardinals",
+    "systemNavigation": "#C41E3A",
+    "selectedItems": "#0C2340",
+    "presenceIndication": "#FEDB00",
+    "notifications": "#0C2340",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mlb"
+    ]
+  },
+  {
+    "name": "St. Louis City SC",
+    "systemNavigation": "#1B1D3E",
+    "selectedItems": "#DD004A",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#DD004A",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mls",
+      "soccer"
+    ]
+  },
+  {
+    "name": "St. Patrick's Day",
+    "systemNavigation": "#0B6623",
+    "selectedItems": "#F2C14E",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#FF883E",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "holiday"
     ]
   },
   {
@@ -3215,6 +5616,20 @@
     ]
   },
   {
+    "name": "Stripe",
+    "systemNavigation": "#0A2540",
+    "selectedItems": "#635BFF",
+    "presenceIndication": "#00D4FF",
+    "notifications": "#FF5996",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "company"
+    ]
+  },
+  {
     "name": "Summer Craze",
     "systemNavigation": "#23A61C",
     "selectedItems": "#FFFFFF",
@@ -3226,6 +5641,20 @@
     "submitterLink": "https://github.com/paracycle/slackthemes",
     "tags": [
       "paracycle"
+    ]
+  },
+  {
+    "name": "Sunderland",
+    "systemNavigation": "#EB172B",
+    "selectedItems": "#FFFFFF",
+    "presenceIndication": "#A68A0D",
+    "notifications": "#000000",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "soccer"
     ]
   },
   {
@@ -3243,6 +5672,20 @@
     ]
   },
   {
+    "name": "Synthwave '84",
+    "systemNavigation": "#262335",
+    "selectedItems": "#FF7EDB",
+    "presenceIndication": "#72F1B8",
+    "notifications": "#FEDE5D",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "classic"
+    ]
+  },
+  {
     "name": "System76",
     "systemNavigation": "#48b9c7",
     "selectedItems": "#faa41a",
@@ -3254,6 +5697,20 @@
     "submitterLink": "https://github.com/paracycle/slackthemes",
     "tags": [
       "paracycle"
+    ]
+  },
+  {
+    "name": "Tampa Bay Buccaneers",
+    "systemNavigation": "#D50A0A",
+    "selectedItems": "#34302B",
+    "presenceIndication": "#FF7900",
+    "notifications": "#34302B",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nfl"
     ]
   },
   {
@@ -3271,6 +5728,20 @@
     ]
   },
   {
+    "name": "Tampa Bay Rays",
+    "systemNavigation": "#092C5C",
+    "selectedItems": "#8FBCE6",
+    "presenceIndication": "#F5D130",
+    "notifications": "#F5D130",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mlb"
+    ]
+  },
+  {
     "name": "Team Pizza",
     "systemNavigation": "#534C55",
     "selectedItems": "#FFB24C",
@@ -3285,6 +5756,20 @@
     ]
   },
   {
+    "name": "Tennessee Titans",
+    "systemNavigation": "#0C2340",
+    "selectedItems": "#4B92DB",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#C8102E",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nfl"
+    ]
+  },
+  {
     "name": "Terminal",
     "systemNavigation": "#000000",
     "selectedItems": "#FFFFFF",
@@ -3296,6 +5781,34 @@
     "submitterLink": "https://github.com/paracycle/slackthemes",
     "tags": [
       "paracycle"
+    ]
+  },
+  {
+    "name": "Texas Rangers",
+    "systemNavigation": "#003278",
+    "selectedItems": "#C0111F",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#C0111F",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mlb"
+    ]
+  },
+  {
+    "name": "Thanksgiving",
+    "systemNavigation": "#5C3317",
+    "selectedItems": "#D2691E",
+    "presenceIndication": "#F4C430",
+    "notifications": "#E25822",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "holiday"
     ]
   },
   {
@@ -3329,7 +5842,7 @@
   {
     "name": "Thinkific",
     "systemNavigation": "#072333",
-    "selectedItems": "#072333",
+    "selectedItems": "#3B5365",
     "presenceIndication": "#1b9eea",
     "notifications": "#1b9eea",
     "windowGradient": false,
@@ -3356,9 +5869,23 @@
     ]
   },
   {
+    "name": "Tokyo Night",
+    "systemNavigation": "#1A1B26",
+    "selectedItems": "#7AA2F7",
+    "presenceIndication": "#9ECE6A",
+    "notifications": "#F7768E",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "classic"
+    ]
+  },
+  {
     "name": "Tomorrow",
     "systemNavigation": "#282a2e",
-    "selectedItems": "#282a2e",
+    "selectedItems": "#595B60",
     "presenceIndication": "#5f89ac",
     "notifications": "#5f89ac",
     "windowGradient": false,
@@ -3370,17 +5897,88 @@
     ]
   },
   {
+    "name": "Toronto Blue Jays",
+    "systemNavigation": "#134A8E",
+    "selectedItems": "#E8291C",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#E8291C",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mlb"
+    ]
+  },
+  {
+    "name": "Toronto FC",
+    "systemNavigation": "#B81137",
+    "selectedItems": "#455560",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#455560",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mls",
+      "soccer"
+    ]
+  },
+  {
     "name": "Toronto Maple Leafs",
     "systemNavigation": "#00205B",
     "selectedItems": "#FFFFFF",
-    "presenceIndication": "#000000",
-    "notifications": "#00205B",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#FFFFFF",
     "windowGradient": false,
     "darkerSidebars": false,
     "submitterName": "michael",
     "submitterLink": "https://michaeldemar.co",
     "tags": [
       "nhl"
+    ]
+  },
+  {
+    "name": "Toronto Raptors",
+    "systemNavigation": "#000000",
+    "selectedItems": "#CE1141",
+    "presenceIndication": "#A1A1A4",
+    "notifications": "#B4975A",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nba"
+    ]
+  },
+  {
+    "name": "Toronto Sceptres",
+    "systemNavigation": "#0B3D91",
+    "selectedItems": "#5EA9DD",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#5EA9DD",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "pwhl"
+    ]
+  },
+  {
+    "name": "Tottenham Hotspur",
+    "systemNavigation": "#132257",
+    "selectedItems": "#FFFFFF",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#FFFFFF",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "soccer"
     ]
   },
   {
@@ -3429,9 +6027,9 @@
   {
     "name": "Twitch",
     "systemNavigation": "#6441a4",
-    "selectedItems": "#6441a4",
-    "presenceIndication": "#6441a4",
-    "notifications": "#6441a4",
+    "selectedItems": "#9069D1",
+    "presenceIndication": "#2BAC76",
+    "notifications": "#E01E5A",
     "windowGradient": false,
     "darkerSidebars": false,
     "submitterName": "paracycle",
@@ -3459,7 +6057,7 @@
   {
     "name": "TYPO3",
     "systemNavigation": "#252525",
-    "selectedItems": "#252525",
+    "selectedItems": "#555555",
     "presenceIndication": "#79a548",
     "notifications": "#c83c3c",
     "windowGradient": false,
@@ -3501,6 +6099,20 @@
     ]
   },
   {
+    "name": "University of British Columbia",
+    "systemNavigation": "#002145",
+    "selectedItems": "#0055B7",
+    "presenceIndication": "#97D4E9",
+    "notifications": "#F2A900",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "school"
+    ]
+  },
+  {
     "name": "University Of Texas",
     "systemNavigation": "#333F48",
     "selectedItems": "#FFFFFF",
@@ -3512,6 +6124,20 @@
     "submitterLink": "https://github.com/paracycle/slackthemes",
     "tags": [
       "paracycle",
+      "school"
+    ]
+  },
+  {
+    "name": "University of Toronto",
+    "systemNavigation": "#002A5C",
+    "selectedItems": "#007FA3",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#F2C14E",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
       "school"
     ]
   },
@@ -3531,11 +6157,39 @@
     ]
   },
   {
-    "name": "Utah Hockey Club",
-    "systemNavigation": "#002B5C",
-    "selectedItems": "#F3A927",
-    "presenceIndication": "#1D4289",
-    "notifications": "#141414",
+    "name": "University of Waterloo",
+    "systemNavigation": "#000000",
+    "selectedItems": "#FFD54F",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#E4B429",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "school"
+    ]
+  },
+  {
+    "name": "Utah Jazz",
+    "systemNavigation": "#2B1B4A",
+    "selectedItems": "#753BBD",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#F9A01B",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nba"
+    ]
+  },
+  {
+    "name": "Utah Mammoth",
+    "systemNavigation": "#0B0B0B",
+    "selectedItems": "#6CACE4",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#6CACE4",
     "windowGradient": false,
     "darkerSidebars": false,
     "submitterName": "michael",
@@ -3545,17 +6199,46 @@
     ]
   },
   {
+    "name": "Valentine's Day",
+    "systemNavigation": "#8B1E3F",
+    "selectedItems": "#F7A1B5",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#E0115F",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "holiday"
+    ]
+  },
+  {
     "name": "Vancouver Canucks",
     "systemNavigation": "#00205B",
     "selectedItems": "#00843D",
     "presenceIndication": "#99999A",
-    "notifications": "#041C2C",
+    "notifications": "#FFFFFF",
     "windowGradient": false,
     "darkerSidebars": false,
     "submitterName": "michael",
     "submitterLink": "https://michaeldemar.co",
     "tags": [
       "nhl"
+    ]
+  },
+  {
+    "name": "Vancouver Whitecaps",
+    "systemNavigation": "#00245E",
+    "selectedItems": "#9DC2EA",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#9DC2EA",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mls",
+      "soccer"
     ]
   },
   {
@@ -3574,8 +6257,22 @@
     ]
   },
   {
+    "name": "Vercel",
+    "systemNavigation": "#000000",
+    "selectedItems": "#0070F3",
+    "presenceIndication": "#50E3C2",
+    "notifications": "#FF0080",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "company"
+    ]
+  },
+  {
     "name": "Visual Composer",
-    "systemNavigation": "#2C3849",
+    "systemNavigation": "#2e4f7e",
     "selectedItems": "#203251",
     "presenceIndication": "#a6c056",
     "notifications": "#e9ae4c",
@@ -3590,9 +6287,9 @@
   {
     "name": "Vue.js",
     "systemNavigation": "#42B983",
-    "selectedItems": "#42B983",
+    "selectedItems": "#008856",
     "presenceIndication": "#FFD41D",
-    "notifications": "#42B983",
+    "notifications": "#E01E5A",
     "windowGradient": false,
     "darkerSidebars": false,
     "submitterName": "paracycle",
@@ -3628,6 +6325,62 @@
     "submitterLink": "https://michaeldemar.co",
     "tags": [
       "nhl"
+    ]
+  },
+  {
+    "name": "Washington Commanders",
+    "systemNavigation": "#5A1414",
+    "selectedItems": "#FFB612",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#FFB612",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nfl"
+    ]
+  },
+  {
+    "name": "Washington Mystics",
+    "systemNavigation": "#002B5C",
+    "selectedItems": "#E03A3E",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#E03A3E",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "wnba"
+    ]
+  },
+  {
+    "name": "Washington Nationals",
+    "systemNavigation": "#AB0003",
+    "selectedItems": "#14225A",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#14225A",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "mlb"
+    ]
+  },
+  {
+    "name": "Washington Wizards",
+    "systemNavigation": "#002B5C",
+    "selectedItems": "#E31837",
+    "presenceIndication": "#C4CED4",
+    "notifications": "#E31837",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "nba"
     ]
   },
   {
@@ -3703,6 +6456,20 @@
     ]
   },
   {
+    "name": "West Ham United",
+    "systemNavigation": "#7A263A",
+    "selectedItems": "#1BB1E7",
+    "presenceIndication": "#F3D459",
+    "notifications": "#1BB1E7",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "soccer"
+    ]
+  },
+  {
     "name": "Wild Cherry",
     "systemNavigation": "#FFB86C",
     "selectedItems": "#E15D97",
@@ -3718,9 +6485,9 @@
   },
   {
     "name": "WillowTree - Dark",
-    "systemNavigation": "#1BD9C4",
+    "systemNavigation": "#308390",
     "selectedItems": "#1BD9C4",
-    "presenceIndication": "#1bd9c4",
+    "presenceIndication": "#1BD9C4",
     "notifications": "#DB6668",
     "windowGradient": false,
     "darkerSidebars": false,
@@ -3732,9 +6499,9 @@
   },
   {
     "name": "WillowTree - Light",
-    "systemNavigation": "#1BD9C4",
+    "systemNavigation": "#F9F9F9",
     "selectedItems": "#1BD9C4",
-    "presenceIndication": "#1bd9c4",
+    "presenceIndication": "#1BD9C4",
     "notifications": "#DB6668",
     "windowGradient": false,
     "darkerSidebars": false,
@@ -3746,7 +6513,7 @@
   },
   {
     "name": "Windows 3.1",
-    "systemNavigation": "#C0C0C0",
+    "systemNavigation": "#FFFFFF",
     "selectedItems": "#001F7E",
     "presenceIndication": "#001F7E",
     "notifications": "#C0C0C0",
@@ -3763,7 +6530,7 @@
   {
     "name": "Windows 95",
     "systemNavigation": "#001F7E",
-    "selectedItems": "#001F7E",
+    "selectedItems": "#534FB8",
     "presenceIndication": "#C0C0C0",
     "notifications": "#C0C0C0",
     "windowGradient": false,
@@ -3779,7 +6546,7 @@
   {
     "name": "Windows XP",
     "systemNavigation": "#0054E3",
-    "selectedItems": "#0054E3",
+    "selectedItems": "#6480FF",
     "presenceIndication": "#ED6D3A",
     "notifications": "#ED6D3A",
     "windowGradient": false,
@@ -3804,6 +6571,20 @@
     "submitterLink": "https://michaeldemar.co",
     "tags": [
       "nhl"
+    ]
+  },
+  {
+    "name": "Wolverhampton Wanderers",
+    "systemNavigation": "#231F20",
+    "selectedItems": "#FDB913",
+    "presenceIndication": "#FFFFFF",
+    "notifications": "#FDB913",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "michael",
+    "submitterLink": "https://michaeldemar.co",
+    "tags": [
+      "soccer"
     ]
   },
   {
@@ -3879,7 +6660,7 @@
   },
   {
     "name": "Yotsuba",
-    "systemNavigation": "#f0e0d6",
+    "systemNavigation": "#ffffee",
     "selectedItems": "#f0e0d6",
     "presenceIndication": "#0000ee",
     "notifications": "#0000ee",
@@ -3894,7 +6675,7 @@
   {
     "name": "Yotsuba B",
     "systemNavigation": "#d6daf0",
-    "selectedItems": "#d6daf0",
+    "selectedItems": "#9B9FB4",
     "presenceIndication": "#34345c",
     "notifications": "#34345c",
     "windowGradient": false,
@@ -3908,9 +6689,9 @@
   {
     "name": "YouTube",
     "systemNavigation": "#CC181E",
-    "selectedItems": "#CC181E",
-    "presenceIndication": "#CC181E",
-    "notifications": "#E04A4D",
+    "selectedItems": "#FF5143",
+    "presenceIndication": "#2BAC76",
+    "notifications": "#ECB22E",
     "windowGradient": false,
     "darkerSidebars": false,
     "submitterName": "paracycle",
@@ -3922,7 +6703,7 @@
   },
   {
     "name": "Zebra",
-    "systemNavigation": "#424242",
+    "systemNavigation": "#131313",
     "selectedItems": "#424242",
     "presenceIndication": "#2ecc71",
     "notifications": "#e74c3c",
@@ -3965,8 +6746,8 @@
   {
     "name": "Zillow",
     "systemNavigation": "#6BB700",
-    "selectedItems": "#6BB700",
-    "presenceIndication": "#6BB700",
+    "selectedItems": "#358600",
+    "presenceIndication": "#ECB22E",
     "notifications": "#EB4D5C",
     "windowGradient": false,
     "darkerSidebars": false,
