@@ -1,16 +1,7 @@
 // lib/theme-utils.ts
 import { InferredColors, RawTheme, Theme } from "@/types/theme";
 import chroma from "chroma-js";
-
-/**
- * Creates a URL-friendly slug from a theme name
- */
-export function createSlug(name: string): string {
-  return name
-    .toLowerCase()
-    .replace(/[^\w\s-]/g, "")
-    .replace(/\s+/g, "-");
-}
+import { createSlug } from "./slug.mjs";
 
 /**
  * Infers necessary colors from base Slack theme colors

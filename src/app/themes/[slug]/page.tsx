@@ -2,6 +2,7 @@ import { CopyThemeButton } from "@/components/themes/CopyThemeButton";
 import { ThemeMockup } from "@/components/themes/ThemeMockup";
 import { themes } from "@/data/themes";
 import { SITE_URL } from "@/lib/constants";
+import { legacySlug } from "@/lib/slug.mjs";
 import {
   describeTheme,
   generateThemeString,
@@ -13,8 +14,19 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
+// Old URLs from before slugs collapsed runs of dashes, mapped to their theme.
+// GitHub Pages can't send real redirects, so each gets a static page that
+// meta-refreshes to the new URL (which Google treats as a redirect).
+const legacyRedirects = new Map(
+  themes
+    .map((theme) => [legacySlug(theme.name), theme] as const)
+    .filter(([old]) => !themes.some((t) => t.slug === old))
+);
+
 export function generateStaticParams() {
-  return themes.map((theme) => ({ slug: theme.slug }));
+  return [...themes.map((theme) => theme.slug), ...legacyRedirects.keys()].map(
+    (slug) => ({ slug })
+  );
 }
 
 function getTheme(slug: string): Theme | undefined {
@@ -27,6 +39,14 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
   const { slug } = await params;
+  const redirectTo = legacyRedirects.get(slug);
+  if (redirectTo) {
+    return {
+      title: `${redirectTo.name} Slack Theme`,
+      robots: { index: false, follow: true },
+      alternates: { canonical: `/themes/${redirectTo.slug}` },
+    };
+  }
   const theme = getTheme(slug);
   if (!theme) return {};
 
@@ -67,6 +87,18 @@ export default async function ThemePage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
+  const redirectTo = legacyRedirects.get(slug);
+  if (redirectTo) {
+    const url = `/themes/${redirectTo.slug}`;
+    return (
+      <div className="p-6">
+        <meta httpEquiv="refresh" content={`0; url=${url}`} />
+        <p>
+          This theme moved to <Link href={url}>{url}</Link>.
+        </p>
+      </div>
+    );
+  }
   const theme = getTheme(slug);
   if (!theme) notFound();
 

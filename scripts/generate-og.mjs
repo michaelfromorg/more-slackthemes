@@ -11,16 +11,11 @@ import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { ImageResponse } from "next/og.js";
+import { createSlug } from "../src/lib/slug.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = resolve(__dirname, "..");
 const outDir = resolve(root, "public/og/themes");
-
-const createSlug = (name) =>
-  name
-    .toLowerCase()
-    .replace(/[^\w\s-]/g, "")
-    .replace(/\s+/g, "-");
 
 const h = (type, style, children) => ({ type, props: { style, children } });
 

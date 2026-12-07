@@ -117,3 +117,13 @@ describe("relatedThemes", () => {
     expect(related.map((t) => t.name)).toEqual(["Scarlet"]);
   });
 });
+
+describe("slugs", () => {
+  it("collapses the dashes around a spaced hyphen", () => {
+    expect(buildTheme({ name: "WillowTree - Dark" }).slug).toBe("willowtree-dark");
+  });
+
+  it("drops punctuation and trims edge dashes", () => {
+    expect(buildTheme({ name: "-Tokyo Night!-" }).slug).toBe("tokyo-night");
+  });
+});
