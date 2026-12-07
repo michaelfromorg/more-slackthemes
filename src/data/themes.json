@@ -483,7 +483,7 @@
     "name": "Christmas",
     "systemNavigation": "#1B5E48",
     "selectedItems": "#db2e3f",
-    "presenceIndication": "#1B5E48",
+    "presenceIndication": "#F2C14E",
     "notifications": "#DB2E3F",
     "windowGradient": false,
     "darkerSidebars": false,
