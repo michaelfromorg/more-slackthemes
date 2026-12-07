@@ -50,7 +50,13 @@ const useThemeStore = create<ThemeStore>((set, get) => ({
   setCurrentTheme: (theme: Theme) => {
     if (typeof window !== "undefined") {
       const url = new URL(window.location.href);
-      url.searchParams.set("theme", theme.slug);
+      // A theme made by the generator isn't in the catalog, so a ?theme=
+      // link to it would load the default theme instead.
+      if (get().themes.some((t) => t.slug === theme.slug)) {
+        url.searchParams.set("theme", theme.slug);
+      } else {
+        url.searchParams.delete("theme");
+      }
       window.history.replaceState({}, "", url.toString());
     }
     set({ currentTheme: theme });

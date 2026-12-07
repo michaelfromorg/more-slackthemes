@@ -103,6 +103,8 @@ export function ThemeGenerator({ open, onOpenChange }: ThemeGeneratorProps) {
 
   const handleImageUpload = (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0];
+    // Clear the input so choosing the same file again still fires onChange.
+    e.target.value = "";
     if (!file) return;
 
     setError(null);
