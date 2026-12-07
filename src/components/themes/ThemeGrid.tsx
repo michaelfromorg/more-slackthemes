@@ -36,11 +36,6 @@ export function ThemeGrid() {
     searchQuery,
   } = useThemeStore();
 
-  // This is stupid
-  filteredThemes.sort((a, b) =>
-    a.name.localeCompare(b.name, undefined, { numeric: true })
-  );
-
   const [columnCount, setColumnCount] = useState(4);
   const [containerWidth, setContainerWidth] = useState(0);
   const [containerHeight, setContainerHeight] = useState(0);
@@ -65,6 +60,17 @@ export function ThemeGrid() {
   const handleKeyDown = useCallback(
     (e: KeyboardEvent) => {
       if (!["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"].includes(e.key))
+        return;
+      // Leave arrows alone while typing (e.g. moving the caret in the search
+      // box), with a modifier held, or when a dialog has focus.
+      const target = e.target as HTMLElement | null;
+      if (
+        e.defaultPrevented ||
+        e.altKey ||
+        e.ctrlKey ||
+        e.metaKey ||
+        target?.closest("input, textarea, select, [contenteditable], [role=dialog]")
+      )
         return;
 
       e.preventDefault(); // Prevent page scrolling

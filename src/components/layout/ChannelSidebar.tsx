@@ -1,12 +1,13 @@
 // components/ChannelSidebar.tsx
+import { useHomeGrid } from "@/hooks/useHomeGrid";
 import useThemeStore from "@/store/theme-store";
 import { ChevronDown, Hash, MessageSquarePlus } from "lucide-react";
 import Avatar from "./Avatar";
 import { TopSidebarSections } from "./SidebarSection";
 
 export function ChannelSidebar() {
-  const { currentTheme, activeTag, getAllTags, getTagCount, setActiveTag } =
-    useThemeStore();
+  const { currentTheme, activeTag, getAllTags, getTagCount } = useThemeStore();
+  const { showTag } = useHomeGrid();
   const { colors, windowGradient } = currentTheme;
   const {
     systemNavigation,
@@ -67,7 +68,7 @@ export function ChannelSidebar() {
                     ? inferred.selectedItemsText
                     : inferred.systemNavigationText,
               }}
-              onClick={() => setActiveTag("general")}
+              onClick={() => showTag("general")}
             >
               <div className="flex items-center gap-2">
                 <Hash className="w-4 h-4" />
@@ -100,7 +101,7 @@ export function ChannelSidebar() {
                         ? inferred.selectedItemsText
                         : inferred.systemNavigationText,
                   }}
-                  onClick={() => setActiveTag(tag)}
+                  onClick={() => showTag(tag)}
                 >
                   <div className="flex items-center gap-2">
                     <Hash className="w-4 h-4" />
