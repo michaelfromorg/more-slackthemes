@@ -10,13 +10,14 @@ A statically-exported Next.js 15 (App Router) site for browsing, sharing, and ge
 
 - `npm run dev` — dev server (Turbopack) at http://localhost:3000
 - `npm run lint` — ESLint (`next lint`)
+- `npm test` — Vitest unit tests
 - `npm run build` — full production pipeline (see below)
 - `npm run generate:og` — regenerate per-theme OG images only
 - `npm run serve` — serve the built `out/` dir locally
 
-There is **no test suite** (no test runner is configured). Verify changes by building and inspecting the exported HTML in `out/`, or by running `npm run dev`. There is no typecheck script; run `npx tsc --noEmit` directly.
+`npm test` runs the Vitest unit tests (`src/**/*.test.ts`), currently covering `theme-utils.ts`. For page-level changes, also build and inspect the exported HTML in `out/`, or run `npm run dev`. There is no typecheck script; run `npx tsc --noEmit` directly.
 
-Node version is pinned via `.nvmrc` (`lts/jod`, i.e. Node 22); CI runs Node 20.
+Node version is pinned via `.nvmrc` (`lts/jod`, i.e. Node 22); CI also runs Node 22.
 
 ### The build pipeline and its env requirement
 

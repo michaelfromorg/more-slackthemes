@@ -1,9 +1,6 @@
-# Allow all crawlers, including AI bots
+# Allow all crawlers, including AI bots. Don't block /_next/: Google needs the
+# JS and CSS there to render pages.
 User-agent: *
 Allow: /
-Disallow: /api/
-Disallow: /_next/
-Disallow: /static/
 
-# Sitemap
 Sitemap: https://slack.michaeldemar.co/sitemap.xml

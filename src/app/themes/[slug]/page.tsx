@@ -2,7 +2,12 @@ import { CopyThemeButton } from "@/components/themes/CopyThemeButton";
 import { ThemeMockup } from "@/components/themes/ThemeMockup";
 import { themes } from "@/data/themes";
 import { SITE_URL } from "@/lib/constants";
-import { describeTheme, generateThemeString } from "@/lib/theme-utils";
+import {
+  describeTheme,
+  generateThemeString,
+  relatedThemes,
+  themeMetaDescription,
+} from "@/lib/theme-utils";
 import { Theme } from "@/types/theme";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -16,26 +21,6 @@ function getTheme(slug: string): Theme | undefined {
   return themes.find((theme) => theme.slug === slug);
 }
 
-// Themes sharing a tag, padded with alphabetical neighbors, for internal links.
-function relatedThemes(theme: Theme): Theme[] {
-  const sorted = [...themes].sort((a, b) =>
-    a.name.localeCompare(b.name, undefined, { numeric: true })
-  );
-  const shared = sorted.filter(
-    (t) => t.slug !== theme.slug && t.tags.some((tag) => theme.tags.includes(tag))
-  );
-  if (shared.length >= 6) return shared.slice(0, 12);
-
-  const index = sorted.findIndex((t) => t.slug === theme.slug);
-  const neighbors = sorted
-    .slice(Math.max(0, index - 6), index + 7)
-    .filter((t) => t.slug !== theme.slug);
-  return [...new Map([...shared, ...neighbors].map((t) => [t.slug, t])).values()].slice(
-    0,
-    12
-  );
-}
-
 export async function generateMetadata({
   params,
 }: {
@@ -46,7 +31,7 @@ export async function generateMetadata({
   if (!theme) return {};
 
   const title = `${theme.name} Slack Theme — Colors & One-Click Install`;
-  const description = describeTheme(theme);
+  const description = themeMetaDescription(theme);
   const ogImage = `/og/themes/${theme.slug}.png`;
 
   return {
@@ -86,7 +71,7 @@ export default async function ThemePage({
   if (!theme) notFound();
 
   const themeString = generateThemeString(theme);
-  const related = relatedThemes(theme);
+  const related = relatedThemes(theme, themes);
 
   const jsonLd = {
     "@context": "https://schema.org",
