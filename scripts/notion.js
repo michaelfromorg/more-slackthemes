@@ -4,6 +4,7 @@ import "dotenv/config";
 import fs from "fs/promises";
 import path, { dirname } from "path";
 import { fileURLToPath } from "url";
+import { parseThemeRow } from "./notion-rows.mjs";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
@@ -34,25 +35,16 @@ async function fetchAllThemes() {
         start_cursor: startCursor,
         page_size: 100, // Maximum allowed by Notion
         sorts: [{ property: "Theme Name", direction: "ascending" }],
+        // The suggestion form is public: only publish rows marked Approved.
+        filter: { property: "Status", status: { equals: "Approved" } },
       });
 
-      const themes = response.results.map((page) => ({
-        name: page.properties["Theme Name"].title[0]?.plain_text || "",
-        systemNavigation:
-          page.properties["System Navigation"].rich_text[0]?.plain_text || "",
-        selectedItems:
-          page.properties["Selected Items"].rich_text[0]?.plain_text || "",
-        presenceIndication:
-          page.properties["Presence Indication"].rich_text[0]?.plain_text || "",
-        notifications:
-          page.properties["Notifications"].rich_text[0]?.plain_text || "",
-        windowGradient: page.properties["Window Gradient"].checkbox,
-        darkerSidebars: page.properties["Darker Sidebars"].checkbox,
-        submitterName:
-          page.properties["Submitter Name"].rich_text[0]?.plain_text || "",
-        submitterLink: page.properties["Submitter Link"].url || "",
-        tags: page.properties["Tags"].multi_select.map((tag) => tag.name),
-      }));
+      const themes = [];
+      for (const page of response.results) {
+        const row = parseThemeRow(page);
+        if (row.theme) themes.push(row.theme);
+        else console.warn(`Skipping ${page.url}: ${row.skipped}`);
+      }
 
       allThemes = [...allThemes, ...themes];
 

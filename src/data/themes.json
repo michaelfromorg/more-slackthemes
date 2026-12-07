@@ -2377,6 +2377,18 @@
     ]
   },
   {
+    "name": "Notion",
+    "systemNavigation": "#2B2B2B",
+    "selectedItems": "#D1D1CF",
+    "presenceIndication": "#2ECC71",
+    "notifications": "#EB5757",
+    "windowGradient": false,
+    "darkerSidebars": false,
+    "submitterName": "",
+    "submitterLink": "",
+    "tags": []
+  },
+  {
     "name": "Numix",
     "systemNavigation": "#2d2d2d",
     "selectedItems": "#2d2d2d",
