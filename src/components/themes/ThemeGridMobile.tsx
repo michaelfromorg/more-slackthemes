@@ -2,51 +2,9 @@
 import { RadioGroup } from "@/components/ui/radio-group";
 import { useThemeAnalytics } from "@/hooks/useThemeAnalytics";
 import useThemeStore from "@/store/theme-store";
-import { Theme } from "@/types/theme";
-import { useEffect, useRef, useState } from "react";
-import { FixedSizeList as List } from "react-window";
-import { ThemePreview } from "./ThemePreview";
-
-const THEME_CARD_HEIGHT = 180;
-const GRID_GAP = 16;
-const ROW_HEIGHT = THEME_CARD_HEIGHT + GRID_GAP;
-const PADDING_SIZE = 16;
-
-interface RowProps {
-  data: {
-    themes: Theme[];
-    setActiveTag: (tag: string) => void;
-    columnWidth: number;
-    columnCount: number;
-  };
-  index: number;
-  style: React.CSSProperties;
-}
-
-const Row = ({ data, index, style }: RowProps) => {
-  const { themes, setActiveTag, columnWidth, columnCount } = data;
-  const startIndex = index * columnCount;
-  const rowThemes = themes.slice(startIndex, startIndex + columnCount);
-
-  const rowStyle = {
-    ...style,
-    height: THEME_CARD_HEIGHT,
-    display: "flex",
-    gap: GRID_GAP,
-    paddingBottom: 0,
-    top: `${parseFloat(style.top as string) + PADDING_SIZE}px`,
-  };
-
-  return (
-    <div style={rowStyle}>
-      {rowThemes.map((theme) => (
-        <div key={theme.slug} style={{ width: columnWidth }}>
-          <ThemePreview theme={theme} setActiveTag={setActiveTag} />
-        </div>
-      ))}
-    </div>
-  );
-};
+import { useEffect, useState } from "react";
+import { List } from "react-window";
+import { GRID_GAP, ROW_HEIGHT, ThemeGridRow } from "./ThemeGridRow";
 
 export function ThemeGridMobile() {
   const { trackThemeView } = useThemeAnalytics();
@@ -61,7 +19,6 @@ export function ThemeGridMobile() {
   const [containerWidth, setContainerWidth] = useState(0);
   const [columnCount, setColumnCount] = useState(1);
   const [containerRef, setContainerRef] = useState<HTMLDivElement | null>(null);
-  const listRef = useRef<List>(null);
 
   // Update column count based on screen size
   useEffect(() => {
@@ -111,20 +68,20 @@ export function ThemeGridMobile() {
       >
         {containerWidth > 0 && (
           <List
-            ref={listRef}
-            height={window.innerHeight - 200} // Adjust based on your header/footer height
-            itemCount={rowCount}
-            itemSize={ROW_HEIGHT}
-            width={containerWidth}
-            itemData={{
+            rowComponent={ThemeGridRow}
+            rowCount={rowCount}
+            rowHeight={ROW_HEIGHT}
+            rowProps={{
               themes: filteredThemes,
               setActiveTag,
               columnWidth,
               columnCount,
             }}
-          >
-            {Row}
-          </List>
+            style={{
+              height: window.innerHeight - 200, // Adjust based on your header/footer height
+              width: containerWidth,
+            }}
+          />
         )}
       </RadioGroup>
     </div>
