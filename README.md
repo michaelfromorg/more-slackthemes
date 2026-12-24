@@ -22,7 +22,7 @@ Inspired by [Slack Themes](https://slackthemes.com).
 
 ### Prerequisites
 
-- Node.js 22.x or higher (`lts/jod` is recommended via `nvm`)
+- Node.js 26.x or higher (`lts/lithium` is recommended via `nvm`)
 - npm, yarn, or pnpm
 
 ### Installation

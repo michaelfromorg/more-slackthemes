@@ -19,7 +19,7 @@ A statically-exported Next.js 16 (App Router) site for browsing, sharing, and ge
 
 `npm test` runs the Vitest unit tests (`*.test.ts` / `*.test.mjs` beside the code they test). For page-level changes, also build and inspect the exported HTML in `out/`, or run `npm run dev`. Pull requests run lint, typecheck, tests and `build:snapshot` in `.github/workflows/checks.yml`.
 
-Node version is pinned via `.nvmrc` (`lts/jod`, i.e. Node 22); CI also runs Node 22.
+Node version is pinned via `.nvmrc` (`lts/lithium`, i.e. Node 26); CI also runs Node 26.
 
 ### The build pipeline and its env requirement
 
