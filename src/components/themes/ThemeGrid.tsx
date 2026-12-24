@@ -35,7 +35,7 @@ export function ThemeGrid() {
     (index: number) => {
       if (!listRef.current) return;
       const row = Math.floor(index / columnCount);
-      listRef.current.scrollToRow({ index: row, align: "smart" });
+      listRef.current.scrollToRow({ index: row, align: "auto" });
     },
     [columnCount, listRef]
   );
