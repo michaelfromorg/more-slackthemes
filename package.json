@@ -18,7 +18,7 @@
     "help": "next --help"
   },
   "dependencies": {
-    "@notionhq/client": "^2.3.0",
+    "@notionhq/client": "^5.35.2",
     "@radix-ui/react-dialog": "^1.3.5",
     "@radix-ui/react-label": "^2.1.20",
     "@radix-ui/react-radio-group": "^1.5.5",
@@ -29,7 +29,7 @@
     "chroma-js": "^3.3.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "dotenv": "^16.6.1",
+    "dotenv": "^18.0.10",
     "lucide-react": "^1.94.0",
     "next": "^16.5.3",
     "next-sitemap": "^4.2.3",
