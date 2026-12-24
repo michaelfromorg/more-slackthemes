@@ -9,7 +9,7 @@ A statically-exported Next.js 16 (App Router) site for browsing, sharing, and ge
 ## Commands
 
 - `npm run dev` — dev server (Turbopack) at http://localhost:3000
-- `npm run lint` — ESLint CLI (flat config in `eslint.config.mjs`; `next lint` no longer exists in Next 16)
+- `npm run lint` — oxlint (config in `.oxlintrc.json`)
 - `npm test` — Vitest unit tests
 - `npm run typecheck` — `tsc --noEmit`
 - `npm run build:snapshot` — build against the committed `themes.json`, no Notion credentials needed
