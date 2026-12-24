@@ -2,29 +2,12 @@ import { RadioGroup } from "@/components/ui/radio-group";
 import { useThemeAnalytics } from "@/hooks/useThemeAnalytics";
 import { movesGridSelection } from "@/lib/keyboard";
 import useThemeStore from "@/store/theme-store";
-import { forwardRef, useCallback, useEffect, useRef, useState } from "react";
-import { FixedSizeList as List } from "react-window";
-import { ThemePreview } from "./ThemePreview";
+import { useCallback, useEffect, useState } from "react";
+import { List, useListRef } from "react-window";
+import { GRID_GAP, ROW_HEIGHT, ThemeGridRow } from "./ThemeGridRow";
 
-const THEME_CARD_HEIGHT = 180;
-const GRID_GAP = 16;
-const ROW_HEIGHT = THEME_CARD_HEIGHT + GRID_GAP;
-
-const PADDING_SIZE = 16;
-
-const InnerElementType = forwardRef<HTMLDivElement, any>(
-  ({ style, ...rest }, ref) => (
-    <div
-      ref={ref}
-      style={{
-        ...style,
-        height: `${parseFloat(style.height) + PADDING_SIZE * 2}px`,
-      }}
-      {...rest}
-    />
-  )
-);
-InnerElementType.displayName = "InnerElementType";
+/** Blank space below the last row, on top of its own height. */
+const LIST_BOTTOM_PADDING = 32;
 
 export function ThemeGrid() {
   const { trackThemeView } = useThemeAnalytics();
@@ -41,7 +24,7 @@ export function ThemeGrid() {
   const [containerWidth, setContainerWidth] = useState(0);
   const [containerHeight, setContainerHeight] = useState(0);
   const [containerRef, setContainerRef] = useState<HTMLDivElement | null>(null);
-  const listRef = useRef<List>(null);
+  const listRef = useListRef(null);
 
   // Find the current theme's index in the filtered themes
   const currentIndex = filteredThemes.findIndex(
@@ -52,9 +35,9 @@ export function ThemeGrid() {
     (index: number) => {
       if (!listRef.current) return;
       const row = Math.floor(index / columnCount);
-      listRef.current.scrollToItem(row, "smart");
+      listRef.current.scrollToRow({ index: row, align: "smart" });
     },
-    [columnCount]
+    [columnCount, listRef]
   );
 
   // Handle keyboard navigation
@@ -157,33 +140,6 @@ export function ThemeGrid() {
   const columnWidth =
     (containerWidth - GRID_GAP * (columnCount - 1)) / columnCount;
 
-  const Row = ({ index, style }: any) => {
-    const startIndex = index * columnCount;
-    const rowThemes = filteredThemes.slice(
-      startIndex,
-      startIndex + columnCount
-    );
-
-    const rowStyle = {
-      ...style,
-      height: THEME_CARD_HEIGHT,
-      display: "flex",
-      gap: GRID_GAP,
-      paddingBottom: 0,
-      top: `${parseFloat(style.top) + PADDING_SIZE}px`,
-    };
-
-    return (
-      <div style={rowStyle}>
-        {rowThemes.map((theme) => (
-          <div key={theme.slug} style={{ width: columnWidth }}>
-            <ThemePreview theme={theme} setActiveTag={setActiveTag} />
-          </div>
-        ))}
-      </div>
-    );
-  };
-
   return (
     <div ref={setContainerRef} className="px-4 h-full">
       <RadioGroup
@@ -198,17 +154,23 @@ export function ThemeGrid() {
       >
         {containerWidth > 0 && (
           <List
-            ref={listRef}
-            height={containerHeight}
-            itemCount={rowCount}
-            innerElementType={InnerElementType}
-            itemSize={ROW_HEIGHT}
-            width={containerWidth}
-            style={{ overflow: "auto" }}
+            listRef={listRef}
+            rowComponent={ThemeGridRow}
+            rowCount={rowCount}
+            rowHeight={(index) =>
+              index === rowCount - 1
+                ? ROW_HEIGHT + LIST_BOTTOM_PADDING
+                : ROW_HEIGHT
+            }
+            rowProps={{
+              themes: filteredThemes,
+              setActiveTag,
+              columnWidth,
+              columnCount,
+            }}
+            style={{ height: containerHeight, width: containerWidth }}
             overscanCount={5}
-          >
-            {Row}
-          </List>
+          />
         )}
       </RadioGroup>
     </div>
