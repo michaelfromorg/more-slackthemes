@@ -60,7 +60,7 @@ export function ThemeMockup({ theme }: ThemeMockupProps) {
       <div className="h-20 w-full flex">
         {/* Workspace Switcher */}
         <div
-          className="w-8 flex-shrink-0 h-full flex flex-col items-center py-1 gap-1"
+          className="w-8 shrink-0 h-full flex flex-col items-center py-1 gap-1"
           style={backgroundStyle}
         >
           <div className="w-6 h-6 rounded bg-gray-400" />

@@ -36,7 +36,7 @@ export function MobileNav() {
       </SheetTrigger>
       <SheetContent
         side="left"
-        className="p-0 w-[0px] max-w-[85vw]"
+        className="p-0 w-0 max-w-[85vw]"
         style={{
           ...backgroundStyle,
           border: "none",

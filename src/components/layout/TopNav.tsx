@@ -69,7 +69,7 @@ export function TopNav() {
           <input
             ref={searchInputRef}
             type="text"
-            className="flex-1 bg-transparent outline-none placeholder:text-inherit placeholder:opacity-50"
+            className="flex-1 bg-transparent outline-hidden placeholder:text-inherit placeholder:opacity-50"
             placeholder={placeholderText}
             value={searchQuery}
             onChange={(e) => search(e.target.value)}

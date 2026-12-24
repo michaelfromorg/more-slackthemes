@@ -162,7 +162,7 @@ export default async function ThemePage({
           return (
             <li key={key} className="flex items-center gap-3">
               <span
-                className="w-6 h-6 rounded border border-gray-200 flex-shrink-0"
+                className="w-6 h-6 rounded border border-gray-200 shrink-0"
                 style={{ backgroundColor: value }}
               />
               <span className="text-sm">{label}</span>

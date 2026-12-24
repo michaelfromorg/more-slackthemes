@@ -55,7 +55,7 @@ export function ThemeShare() {
             title={`Theme colors: ${themeString}`}
           />
         </div>
-        <div className="flex gap-2 flex-shrink-0">
+        <div className="flex gap-2 shrink-0">
           <ResponsiveButton
             onClick={handleAddToSlack}
             className="shrink-0 bg-[#4A154B] hover:bg-[#611f69] text-white"
